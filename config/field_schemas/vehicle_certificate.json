@@ -1,0 +1,362 @@
+{
+  "schema_id": "vehicle_certificate.2.2.1",
+  "document_type": "vehicle_certificate",
+  "excluded_labels": [
+    "二维码",
+    "二维码内容"
+  ],
+  "groups": [
+    {
+      "group_id": "basic",
+      "label": "合格证及车辆基本信息",
+      "ordinal": 1
+    },
+    {
+      "group_id": "engine",
+      "label": "底盘及发动机信息",
+      "ordinal": 2
+    },
+    {
+      "group_id": "dimensions",
+      "label": "车辆尺寸及底盘参数",
+      "ordinal": 3
+    },
+    {
+      "group_id": "mass",
+      "label": "车辆质量及载荷参数",
+      "ordinal": 4
+    },
+    {
+      "group_id": "manufacturing",
+      "label": "乘员及车辆制造信息",
+      "ordinal": 5
+    }
+  ],
+  "fields": [
+    {
+      "key": "certificate_number",
+      "label": "合格证编号",
+      "ordinal": 1,
+      "group_id": "basic"
+    },
+    {
+      "key": "issue_date",
+      "label": "发证日期",
+      "ordinal": 2,
+      "group_id": "basic"
+    },
+    {
+      "key": "manufacturer_name",
+      "label": "车辆制造企业名称",
+      "ordinal": 3,
+      "group_id": "basic"
+    },
+    {
+      "key": "vehicle_brand_name",
+      "label": "车辆品牌/车辆名称",
+      "ordinal": 4,
+      "group_id": "basic"
+    },
+    {
+      "key": "vehicle_model",
+      "label": "车辆型号",
+      "ordinal": 5,
+      "group_id": "basic"
+    },
+    {
+      "key": "vin",
+      "label": "车辆识别代号/车架号",
+      "ordinal": 6,
+      "group_id": "basic",
+      "aliases": [
+        "车辆识别代号",
+        "车架号",
+        "车辆识别代号/车架号码"
+      ]
+    },
+    {
+      "key": "vehicle_color",
+      "label": "车身颜色",
+      "ordinal": 7,
+      "group_id": "basic",
+      "aliases": [
+        "颜色"
+      ]
+    },
+    {
+      "key": "chassis_model_id",
+      "label": "底盘型号/底盘ID",
+      "ordinal": 8,
+      "group_id": "engine"
+    },
+    {
+      "key": "chassis_certificate_number",
+      "label": "底盘合格证编号",
+      "ordinal": 9,
+      "group_id": "engine"
+    },
+    {
+      "key": "engine_model",
+      "label": "发动机型号",
+      "ordinal": 10,
+      "group_id": "engine"
+    },
+    {
+      "key": "engine_number",
+      "label": "发动机号",
+      "ordinal": 11,
+      "group_id": "engine",
+      "aliases": [
+        "发动机号码"
+      ]
+    },
+    {
+      "key": "fuel_type",
+      "label": "燃料种类",
+      "ordinal": 12,
+      "group_id": "engine"
+    },
+    {
+      "key": "displacement_power",
+      "label": "排量和功率",
+      "ordinal": 13,
+      "group_id": "engine",
+      "aliases": [
+        "排量和功率(ml/kW)",
+        "排量/功率",
+        "排量/功率(ml/kW)"
+      ],
+      "components": [
+        {
+          "key": "displacement",
+          "label": "排量"
+        },
+        {
+          "key": "power",
+          "label": "功率"
+        }
+      ]
+    },
+    {
+      "key": "emission_standard",
+      "label": "排放标准",
+      "ordinal": 14,
+      "group_id": "engine"
+    },
+    {
+      "key": "fuel_consumption",
+      "label": "油耗",
+      "ordinal": 15,
+      "group_id": "engine"
+    },
+    {
+      "key": "overall_dimensions",
+      "label": "外廓尺寸（mm）",
+      "ordinal": 16,
+      "group_id": "dimensions",
+      "aliases": [
+        "外廓尺寸",
+        "外廓尺寸(长×宽×高)",
+        "外廓尺寸(长×宽×高)(mm)",
+        "外廓尺寸(长/宽/高)"
+      ],
+      "components": [
+        {
+          "key": "length",
+          "label": "长"
+        },
+        {
+          "key": "width",
+          "label": "宽"
+        },
+        {
+          "key": "height",
+          "label": "高"
+        }
+      ]
+    },
+    {
+      "key": "cargo_inner_dimensions",
+      "label": "货厢内部尺寸（mm）",
+      "ordinal": 17,
+      "group_id": "dimensions",
+      "aliases": [
+        "货厢内部尺寸",
+        "货厢内部尺寸(长×宽×高)",
+        "货厢内部尺寸(长×宽×高)(mm)",
+        "货厢内部尺寸(长/宽/高)"
+      ],
+      "components": [
+        {
+          "key": "length",
+          "label": "长"
+        },
+        {
+          "key": "width",
+          "label": "宽"
+        },
+        {
+          "key": "height",
+          "label": "高"
+        }
+      ]
+    },
+    {
+      "key": "leaf_spring_count",
+      "label": "钢板弹簧片数（片）",
+      "ordinal": 18,
+      "group_id": "dimensions",
+      "aliases": [
+        "钢板弹簧片数"
+      ]
+    },
+    {
+      "key": "tire_count",
+      "label": "轮胎数",
+      "ordinal": 19,
+      "group_id": "dimensions"
+    },
+    {
+      "key": "tire_specification",
+      "label": "轮胎规格",
+      "ordinal": 20,
+      "group_id": "dimensions"
+    },
+    {
+      "key": "track_width_front_rear",
+      "label": "轮距（前/后）（mm）",
+      "ordinal": 21,
+      "group_id": "dimensions",
+      "aliases": [
+        "轮距(前/后)",
+        "轮距"
+      ],
+      "components": [
+        {
+          "key": "front",
+          "label": "前轮距"
+        },
+        {
+          "key": "rear",
+          "label": "后轮距"
+        }
+      ]
+    },
+    {
+      "key": "wheelbase",
+      "label": "轴距（mm）",
+      "ordinal": 22,
+      "group_id": "dimensions",
+      "aliases": [
+        "轴距"
+      ]
+    },
+    {
+      "key": "axle_load",
+      "label": "轴荷（kg）",
+      "ordinal": 23,
+      "group_id": "dimensions",
+      "aliases": [
+        "轴荷",
+        "轴荷(1轴/2轴)",
+        "轴荷(1轴/2轴/3轴)"
+      ]
+    },
+    {
+      "key": "axle_count",
+      "label": "轴数",
+      "ordinal": 24,
+      "group_id": "dimensions"
+    },
+    {
+      "key": "steering_type",
+      "label": "转向形式",
+      "ordinal": 25,
+      "group_id": "dimensions"
+    },
+    {
+      "key": "gross_mass",
+      "label": "总质量（kg）",
+      "ordinal": 26,
+      "group_id": "mass",
+      "aliases": [
+        "总质量"
+      ]
+    },
+    {
+      "key": "curb_mass",
+      "label": "整备质量（kg）",
+      "ordinal": 27,
+      "group_id": "mass",
+      "aliases": [
+        "整备质量"
+      ]
+    },
+    {
+      "key": "rated_load_mass",
+      "label": "额定载质量（kg）",
+      "ordinal": 28,
+      "group_id": "mass",
+      "aliases": [
+        "额定载质量"
+      ]
+    },
+    {
+      "key": "load_utilization_factor",
+      "label": "载质量利用系数",
+      "ordinal": 29,
+      "group_id": "mass"
+    },
+    {
+      "key": "maximum_towing_mass",
+      "label": "准牵引总质量（kg）",
+      "ordinal": 30,
+      "group_id": "mass",
+      "aliases": [
+        "准牵引总质量"
+      ]
+    },
+    {
+      "key": "maximum_semitrailer_saddle_mass",
+      "label": "半挂车鞍座最大允许总质量（kg）",
+      "ordinal": 31,
+      "group_id": "mass",
+      "aliases": [
+        "半挂车鞍座最大允许总质量"
+      ]
+    },
+    {
+      "key": "cab_seating_capacity",
+      "label": "驾驶室准乘人数（人）",
+      "ordinal": 32,
+      "group_id": "manufacturing",
+      "aliases": [
+        "驾驶室准乘人数"
+      ]
+    },
+    {
+      "key": "rated_passenger_capacity",
+      "label": "额定载客（人）",
+      "ordinal": 33,
+      "group_id": "manufacturing",
+      "aliases": [
+        "额定载客"
+      ]
+    },
+    {
+      "key": "maximum_design_speed",
+      "label": "最高设计车速（km/h）",
+      "ordinal": 34,
+      "group_id": "manufacturing",
+      "aliases": [
+        "最高设计车速"
+      ]
+    },
+    {
+      "key": "manufacturing_date",
+      "label": "车辆制造日期",
+      "ordinal": 35,
+      "group_id": "manufacturing"
+    }
+  ]
+}

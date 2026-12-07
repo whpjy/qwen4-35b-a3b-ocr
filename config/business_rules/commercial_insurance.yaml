@@ -1,0 +1,17 @@
+version: 1
+# 客户尚未提供标准；以下仅为项目基础完整性规则。
+# 获得客户确认并更新必保险种/最低保额后，才可改为true。
+customer_standard_configured: false
+name: 商业险基础完整性标准
+scope_note: 项目配置的业务完整性规则，不代表监管、法律或承保充分性结论
+required_coverages:
+  - code: vehicle_damage
+    name: 机动车损失保险
+    aliases: [机动车损失保险, 新能源汽车损失保险]
+    minimum_amount: 0.01
+  - code: third_party_liability
+    name: 机动车第三者责任保险
+    aliases: [机动车第三者责任保险, 新能源汽车第三者责任保险]
+    minimum_amount: 0.01
+shared_limit_markers: [共享保额, 共用保额]
+service_markers: [道路救援, 代为送检, 代为驾驶, 安全检测, 特约条款]

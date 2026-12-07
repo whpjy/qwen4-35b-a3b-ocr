@@ -1,0 +1,26 @@
+# Synthetic providers for generic verifier/transport regressions only.
+providers:
+  test_qwen:
+    kind: vision
+    base_url: http://synthetic-reader.test/v1
+    model: SyntheticVisionReader
+    requires_api_key: false
+    timeout: 180
+    vision_content_order: images_first
+    vision_max_image_side: null
+  hunyuan_ocr:
+    kind: vision
+    base_url: http://synthetic-hunyuan.test/v1
+    model: HunyuanOCR
+    requires_api_key: false
+    timeout: 180
+    vision_content_order: images_first
+    vision_max_image_side: 1920
+    extra_body:
+      max_tokens: 2048
+  pp_ocrv6:
+    kind: pp_ocr
+    base_url: http://synthetic-pp.test
+    endpoint: /layout-parsing
+    timeout: 120
+    max_image_side: 1920

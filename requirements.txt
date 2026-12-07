@@ -1,0 +1,11 @@
+# Python-only deployment; no Harness/Node/MCP runtime.
+fastapi==0.165.0
+uvicorn[standard]==0.54.0
+python-multipart==0.0.34
+PyYAML==6.0.4
+requests==2.34.2
+Pillow==11.3.0
+numpy==2.5.5
+opencv-python-headless==4.10.0.84
+tzdata==2026.6
+pypdfium2==5.15.2

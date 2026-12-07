@@ -1,0 +1,62 @@
+{
+  "models": {
+    "pp_ocr": "pp_ocrv6",
+    "hunyuan_ocr": "hunyuan_ocr",
+    "qwen": "qwen4_local_35b_a3b"
+  },
+  "limits": {
+    "max_model_calls": 64,
+    "max_tool_calls": 160,
+    "max_assets": 24,
+    "max_rechecks_per_field": 3,
+    "max_regions_per_field": 3,
+    "max_seconds": 1200,
+    "request_timeout": 240,
+    "max_image_pixels": 30000000,
+    "max_text_chars": 40000,
+    "max_result_chars": 14000,
+    "max_pages": 5,
+    "max_upload_bytes": 20971520
+  },
+  "reader_recovery": {
+    "connect_seconds": 3,
+    "request_seconds": {
+      "pp_ocr": 12,
+      "hunyuan_ocr": 45,
+      "qwen": 240
+    },
+    "hunyuan_output_tokens": 8192,
+    "max_retries": 1,
+    "retry_min_seconds": 6
+  },
+  "fast": {
+    "max_seconds": 60,
+    "ocr_seconds": 10,
+    "review_seconds": 10
+  },
+  "planner": {
+    "context_window": 65536,
+    "max_tokens": 8192,
+    "timeout_seconds": 900,
+    "max_retries": 2,
+    "reasoning": "high"
+  },
+  "three_model_verification": {
+    "strategy": "quick",
+    "primary_reader": "direct24",
+    "max_seconds": 900,
+    "initial_seconds": 300,
+    "extract_seconds": 240,
+    "review_seconds": 180,
+    "max_short_chars": 50,
+    "fallback_on_hunyuan_timeout": true,
+    "max_regions": 6,
+    "targeted_review": false,
+    "targeted_review_seconds": 12,
+    "targeted_review_max_fields": 6,
+    "visual_review": true,
+    "visual_seconds": 120,
+    "max_seal_regions": 3,
+    "max_agreement_regions": 2
+  }
+}

@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>商业险识别 · 接口说明</title>
+  <style>
+    *{box-sizing:border-box}body{margin:0;background:#f5f7fa;color:#24354a;font:14px/1.8 system-ui,-apple-system,"Microsoft YaHei",sans-serif}
+    header{background:#fff;border-bottom:1px solid #dde5ef;padding:14px max(24px,calc((100vw - 1120px)/2));display:flex;gap:24px;justify-content:space-between;align-items:center}
+    header strong{font-size:18px}a{color:#2459a6;text-decoration:none}a:hover{text-decoration:underline}main{max-width:1120px;margin:auto;padding:28px 24px 60px}h1{font-size:27px;margin:0 0 6px}h2{font-size:19px;margin:32px 0 12px}h3{font-size:15px;margin:20px 0 8px}p{margin:8px 0}nav{display:flex;gap:18px;flex-wrap:wrap;margin:20px 0}.card{background:white;border:1px solid #e0e7ef;border-radius:10px;padding:18px 22px;margin:14px 0}.addresses{display:grid;grid-template-columns:120px 1fr;gap:8px 16px;overflow-wrap:anywhere}.muted{color:#748195}.note{border-left:3px solid #6b8fbd;background:#edf3fb;padding:12px 16px;margin:16px 0}code{font-family:Consolas,monospace;font-size:12px;overflow-wrap:anywhere}p code,td code{color:#214f89;background:#eff4fa;padding:2px 4px;border-radius:3px}pre{overflow:auto;background:#142237;color:#dce8f6;padding:18px;border-radius:8px;line-height:1.7;margin:10px 0;tab-size:4}pre code{font-size:12px;overflow-wrap:normal}table{border-collapse:collapse;width:100%;background:#fff;font-size:13px}th,td{border-bottom:1px solid #e4eaf1;padding:10px 12px;text-align:left;vertical-align:top}th{background:#edf2f8;font-weight:600}.table{overflow:auto;border:1px solid #e0e7ef;border-radius:8px}td:first-child{white-space:nowrap}.method{font-size:11px;font-weight:700;color:#276d53}.post{color:#8a5d17}ul,ol{padding-left:23px}li{margin:4px 0}footer{margin-top:30px;color:#8391a2;font-size:12px}button{font:inherit;border:1px solid #ccd8e8;background:white;color:#2459a6;padding:4px 12px;border-radius:6px;cursor:pointer}.codeTitle{display:flex;align-items:center;justify-content:space-between;gap:12px}.codeTitle h3{margin-bottom:0}@media(max-width:650px){main{padding:18px 14px}header{padding:12px 14px}header strong{font-size:15px}.card{padding:14px}.addresses{grid-template-columns:1fr;gap:2px}th,td{padding:8px}h1{font-size:22px}}
+  </style>
+</head>
+<body>
+<header><strong>商业险识别 · 接口说明</strong><a href="/commercial-insurance">打开识别页面 ↗</a></header>
+<main>
+  <h1>上传保单，异步获取识别结果</h1>
+  <p class="muted">新版三模型快速校验 · 图片 / PDF · 本页示例使用当前服务器地址，无需外网加载文档资源。</p>
+  <section class="card addresses" aria-label="测试地址">
+    <span class="muted">前端测试</span><a data-link="/commercial-insurance" href="/commercial-insurance">/commercial-insurance</a>
+    <span class="muted">接口根地址</span><code data-origin>当前服务器</code>
+    <span class="muted">接口说明</span><a data-link="/api-docs" href="/api-docs">/api-docs</a>
+    <span class="muted">服务状态</span><a data-link="/api/health" href="/api/health" target="_blank" rel="noreferrer">/api/health</a>
+  </section>
+  <nav aria-label="文档目录"><a href="#quickstart">快速测试</a><a href="#parameters">上传参数</a><a href="#result">读取结果</a><a href="#endpoints">接口列表</a><a href="#errors">状态与异常</a></nav>
+  <p>调用流程：<b>上传创建任务 → 获取任务 ID → 轮询进度 → 读取结果或下载 JSON</b>。创建请求返回 HTTP 200 仅表示任务已创建，尚未完成识别。</p>
+  <div class="note">本服务固定使用 <code>document=commercial_insurance</code> 和 <code>execution_mode=three_model_verification_quick</code>，仅开放商业险识别功能。接口目前无需 Authorization；同事需能访问本服务器所在网络。</div>
+
+  <h2 id="quickstart">1. 快速测试</h2>
+  <div class="codeTitle"><h3>cURL · 创建任务</h3><button type="button" data-copy="curl-create">复制</button></div>
+  <p>Linux / macOS / Git Bash 示例；Windows PowerShell 可使用 <code>curl.exe</code>，将以下命令写在一行。</p>
+  <pre><code id="curl-create" data-base>curl -X POST "__BASE__/api/v1/ocr/sessions" \
+  -F "document=commercial_insurance" \
+  -F "execution_mode=three_model_verification_quick" \
+  -F "reasoning=off" \
+  -F "files=@policy.png"</code></pre>
+  <p>多张图片：重复添加 <code>-F "files=@page2.jpg"</code>。PDF：改为 <code>-F "files=@policy.pdf"</code>。不要手工设置 Content-Type，客户端会自动生成 multipart boundary。</p>
+  <h3>创建响应（结构示意）</h3>
+  <pre><code>{
+  "id": "&lt;32位任务ID&gt;",
+  "title": "policy.png",
+  "document": "commercial_insurance",
+  "execution_mode": "three_model_verification_quick",
+  "reasoning": "off",
+  "status": "queued",
+  "error": null
+}</code></pre>
+  <div class="codeTitle"><h3>Python · 上传、轮询并保存业务结果</h3><button type="button" data-copy="python-example">复制</button></div>
+  <p>安装客户端：<code>pip install requests</code>。把 <code>policy.png</code> 改为待测文件路径。</p>
+  <pre><code id="python-example" data-base>import json
+import time
+from pathlib import Path
+import requests
+
+BASE = "__BASE__"
+path = Path("policy.png")  # 也可以是 policy.pdf
+with path.open("rb") as file:
+    response = requests.post(
+        BASE + "/api/v1/ocr/sessions",
+        data={"document": "commercial_insurance",
+              "execution_mode": "three_model_verification_quick",
+              "reasoning": "off"},
+        files=[("files", (path.name, file))],
+        timeout=60,
+    )
+response.raise_for_status()
+session_id = response.json()["id"]
+print("任务 ID:", session_id)
+
+deadline = time.monotonic() + 600  # 客户端等待上限，可自行调整
+terminal = {"completed", "failed", "cancelled", "interrupted"}
+while True:
+    response = requests.get(
+        BASE + f"/api/v1/ocr/sessions/{session_id}", timeout=30)
+    response.raise_for_status()
+    detail = response.json()
+    if detail["status"] in terminal:
+        break
+    if time.monotonic() &gt; deadline:
+        raise TimeoutError(f"等待超时，任务仍可能运行，可用 ID 继续查询: {session_id}")
+    time.sleep(2)
+
+if detail["status"] != "completed":
+    raise RuntimeError(detail.get("error") or detail["status"])
+
+report = detail.get("verification") or {}
+print("输出状态:", report.get("output_status"))
+print("整单耗时:", report.get("elapsed_seconds"), "秒")
+business = detail["result"]["business_result"]
+Path("business_result.json").write_text(
+    json.dumps(business, ensure_ascii=False, indent=2), encoding="utf-8")
+for field in business["standard_fields"]:
+    value = field.get("value")
+    if value is None:
+        value = field.get("value_original")
+    print(field["label"], value, field["value_status"])
+</code></pre>
+
+  <h2 id="parameters">2. 上传参数</h2>
+  <p><span class="method post">POST</span> <code>/api/v1/ocr/sessions</code>，请求格式 <code>multipart/form-data</code>。</p>
+  <div class="table"><table><thead><tr><th>参数</th><th>类型</th><th>填写方式</th></tr></thead><tbody>
+    <tr><td><code>document</code></td><td>字符串</td><td>必填：<code>commercial_insurance</code></td></tr>
+    <tr><td><code>execution_mode</code></td><td>字符串</td><td>必填：<code>three_model_verification_quick</code></td></tr>
+    <tr><td><code>files</code></td><td>文件，可重复</td><td>至少一个文件。支持 PNG、JPG/JPEG、WEBP、BMP、TIF/TIFF、PDF。</td></tr>
+    <tr><td><code>reasoning</code></td><td>字符串</td><td>建议传 <code>off</code>；固定使用三模型快速校验。</td></tr>
+  </tbody></table></div>
+  <p>默认合计最多 <b>5 页、20 MiB</b>。PDF 按展开后的页数计入限制；实际限制可通过 <code>GET /api/v1/ocr/options</code> 获取。不要传自定义 fields 或交强险专用核验参数。</p>
+  <p>同一保单的多页可一起上传。<b>不同保单建议分别创建任务</b>：多份保单合并后，同名字段可能保留冲突；前端按来源页显示，但下载的业务 JSON 仍保留原始合并及审计信息。</p>
+
+  <h2 id="result">3. 查询与读取结果</h2>
+  <pre><code data-base>curl "__BASE__/api/v1/ocr/sessions/&lt;session_id&gt;"
+curl -o business_result.json "__BASE__/api/v1/ocr/sessions/&lt;session_id&gt;/downloads/result"
+curl -o verification.json "__BASE__/api/v1/ocr/sessions/&lt;session_id&gt;/downloads/verification"</code></pre>
+  <div class="table"><table><thead><tr><th>响应路径</th><th>含义</th></tr></thead><tbody>
+    <tr><td><code>status</code></td><td>任务运行状态，详见下方状态表。</td></tr>
+    <tr><td><code>error</code></td><td>任务失败说明；正常完成通常为 null。</td></tr>
+    <tr><td><code>result.business_result</code></td><td>完整商业险业务 JSON，下载 result 得到的也是此对象。</td></tr>
+    <tr><td><code>result.business_result.standard_fields</code></td><td>标准字段数组。每项含 key、label、value、value_original、value_status、processing_status 和来源引用。</td></tr>
+    <tr><td><code>result.business_result.insurance_items</code></td><td>险种明细；每项 name 对应险种名称，attributes 保存实际属性和值。</td></tr>
+    <tr><td><code>result.business_result.special_agreements</code></td><td>特别约定原文及 fragments。补充字段在 extra_fields，来源观察在 observations。</td></tr>
+    <tr><td><code>verification.output_status</code></td><td><code>complete</code> / <code>partial</code> / <code>failed</code>。与任务是否结束分别判断。</td></tr>
+    <tr><td><code>verification.elapsed_seconds</code></td><td>识别整单耗时（秒）；各阶段耗时在 verification.stages。</td></tr>
+    <tr><td><code>verification.errors</code></td><td>模型调用异常。混元超时兜底等信息可能在 source_fallback。</td></tr>
+    <tr><td><code>assets</code></td><td>原图及裁剪图。url 为同源相对地址；无 parent_asset_id 的项为原始页面。</td></tr>
+  </tbody></table></div>
+  <h3>字段示例（结构示意）</h3>
+  <pre><code>{
+  "key": "engine_number",
+  "label": "发动机号码",
+  "value": "24KG261T513D",
+  "value_original": "24KG261T513D",
+  "value_status": "present",
+  "processing_status": "resolved",
+  "source_observation_ids": ["verified_12"],
+  "evidence_refs": [],
+  "issues": []
+}</code></pre>
+  <p>优先读取 <code>value</code>，其为 null 时可查看 <code>value_original</code>；布尔值 false 必须保留。不要把 value_status 或 processing_status 当作字段原文，也不要把空值自动当作“材料没有此字段”。冲突候选可通过 source_observation_ids 关联 observations 查看。</p>
+  <p>任务完成、三模型一致或 <code>resolved</code> 均不等于人工验收正确率。<code>partial</code> 表示保存了部分结果但来源调用有异常或未完成，应结合 errors 检查。</p>
+
+  <h2 id="endpoints">4. 接口列表</h2>
+  <div class="table"><table><thead><tr><th>方法</th><th>路径</th><th>作用</th></tr></thead><tbody>
+    <tr><td class="method">GET</td><td><code>/api/health</code></td><td>服务存活。模型能否实际识别需上传测试。</td></tr>
+    <tr><td class="method">GET</td><td><code>/api/v1/ocr/options</code></td><td>配置就绪状态、材料类型和上传限制。</td></tr>
+    <tr><td class="method post">POST</td><td><code>/api/v1/ocr/sessions</code></td><td>上传并创建识别任务。</td></tr>
+    <tr><td class="method">GET</td><td><code>/api/v1/ocr/sessions</code></td><td>最近任务，返回 <code>{"sessions": [...]}</code>。</td></tr>
+    <tr><td class="method">GET</td><td><code>/api/v1/ocr/sessions/{id}</code></td><td>查询进度、结果、计时及来源图。</td></tr>
+    <tr><td class="method post">POST</td><td><code>/api/v1/ocr/sessions/{id}/cancel</code></td><td>停止指定任务，无需请求体。之后查询状态确认。</td></tr>
+    <tr><td class="method">GET</td><td><code>/api/v1/ocr/sessions/{id}/downloads/result</code></td><td>下载完整业务 JSON；请在任务正常完成后调用。</td></tr>
+    <tr><td class="method">GET</td><td><code>/api/v1/ocr/sessions/{id}/downloads/verification</code></td><td>下载校验报告。</td></tr>
+    <tr><td class="method">GET</td><td><code>/api/v1/ocr/sessions/{id}/assets/{asset_id}</code></td><td>原图或裁剪图，建议使用详情中的 assets[].url。</td></tr>
+    <tr><td class="method">GET</td><td><code>/api/v1/ocr/sessions/{id}/events?cursor=0</code></td><td>可选：增量过程事件，返回 events、cursor、has_more、status；下一次传回 cursor。</td></tr>
+  </tbody></table></div>
+
+  <h2 id="errors">5. 状态与异常</h2>
+  <div class="table"><table><thead><tr><th>status</th><th>处理方式</th></tr></thead><tbody>
+    <tr><td><code>queued</code></td><td>排队，继续轮询。</td></tr>
+    <tr><td><code>running</code></td><td>识别中，建议每 1～2 秒查询一次。</td></tr>
+    <tr><td><code>cancelling</code></td><td>正在停止，继续查询直至终态。</td></tr>
+    <tr><td><code>completed</code></td><td>任务正常结束，读取 result 并检查 verification.output_status。</td></tr>
+    <tr><td><code>failed</code></td><td>失败终态，查看 error。</td></tr>
+    <tr><td><code>cancelled</code></td><td>已停止，无需继续轮询。</td></tr>
+    <tr><td><code>interrupted</code></td><td>重启等原因中断，记录仍可查询，需重新创建任务识别。</td></tr>
+  </tbody></table></div>
+  <ul>
+    <li><b>400</b>：材料、方法、图片/PDF、页数或大小不符合要求，错误信息在 <code>detail</code>。</li>
+    <li><b>422</b>：缺少 files 等表单必需字段，detail 可能是校验错误数组。</li>
+    <li><b>404</b>：任务或文件不存在，或结果文件尚未生成。未开放的路径也可能返回 404 / 405。</li>
+    <li>创建请求与模型识别是异步的，不要通过反复提交新任务来等待。客户端轮询超时不会自动停止服务器任务，可继续使用原 ID 查询，或显式调用 cancel。</li>
+  </ul>
+  <footer>商业险专用服务 · 本说明与当前上传/会话接口配套。结果示例仅用于解释响应结构。</footer>
+</main>
+<script>
+  const base = location.origin;
+  document.querySelectorAll('[data-origin]').forEach(el => el.textContent = base);
+  document.querySelectorAll('[data-link]').forEach(el => { el.href = base + el.dataset.link; el.textContent = el.href; });
+  document.querySelectorAll('[data-base]').forEach(el => { el.textContent = el.textContent.replaceAll('__BASE__', base); });
+  document.querySelectorAll('[data-copy]').forEach(button => button.addEventListener('click', async () => {
+    const code = document.getElementById(button.dataset.copy);
+    try {
+      if (!navigator.clipboard) throw new Error('Clipboard unavailable');
+      await navigator.clipboard.writeText(code.textContent);
+      button.textContent = '已复制';
+      setTimeout(() => button.textContent = '复制', 1400);
+    } catch {
+      const selection = window.getSelection(), range = document.createRange();
+      range.selectNodeContents(code); selection.removeAllRanges(); selection.addRange(range);
+      button.textContent = '已选中，请按 Ctrl+C';
+    }
+  }));
+</script>
+</body>
+</html>

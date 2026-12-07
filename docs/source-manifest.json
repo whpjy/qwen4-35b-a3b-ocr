@@ -1,0 +1,1006 @@
+{
+  "source_commit": "5651a7983b004a2247ff58f85f87d5546e1ac16a",
+  "files": {
+    "backend/harness_ocr/app.py": {
+      "source": "integrations/harness-ocr/backend/harness_ocr/app.py",
+      "source_sha256": "09009739dbf2cd1a7af72b16e8bbced23fe9125c84a8d2dce56fabcc02d9ec1c",
+      "extracted_sha256": "d4fe0c0973192c19523c8f5d9bc9d10f02a21de07c79e5774025c320f31bb53c",
+      "unchanged": false,
+      "source_lf_sha256": "09009739dbf2cd1a7af72b16e8bbced23fe9125c84a8d2dce56fabcc02d9ec1c",
+      "byte_identical": false
+    },
+    "backend/harness_ocr/budget.py": {
+      "source": "integrations/harness-ocr/backend/harness_ocr/budget.py",
+      "source_sha256": "7005de8146af115569f79d21040c0c73095b99c6b713cbc7a29bb0ead3c3b4a7",
+      "extracted_sha256": "7005de8146af115569f79d21040c0c73095b99c6b713cbc7a29bb0ead3c3b4a7",
+      "unchanged": true,
+      "source_lf_sha256": "7005de8146af115569f79d21040c0c73095b99c6b713cbc7a29bb0ead3c3b4a7",
+      "byte_identical": true
+    },
+    "backend/harness_ocr/commercial_app.py": {
+      "source": "integrations/harness-ocr/backend/harness_ocr/commercial_app.py",
+      "source_sha256": "aea7c11e31e054708ee00d02975095fa7b88f8a788ade926b1fc45f4321be474",
+      "extracted_sha256": "aea7c11e31e054708ee00d02975095fa7b88f8a788ade926b1fc45f4321be474",
+      "unchanged": true,
+      "source_lf_sha256": "aea7c11e31e054708ee00d02975095fa7b88f8a788ade926b1fc45f4321be474",
+      "byte_identical": true
+    },
+    "backend/harness_ocr/commercial_primary.py": {
+      "source": "integrations/harness-ocr/backend/harness_ocr/commercial_primary.py",
+      "source_sha256": "f9ee60cf8025590a9fd3e447084e33fda15a88a389f29b1df0461ed976dab052",
+      "extracted_sha256": "f9ee60cf8025590a9fd3e447084e33fda15a88a389f29b1df0461ed976dab052",
+      "unchanged": true,
+      "source_lf_sha256": "f9ee60cf8025590a9fd3e447084e33fda15a88a389f29b1df0461ed976dab052",
+      "byte_identical": true
+    },
+    "backend/harness_ocr/commercial_reading.py": {
+      "source": "integrations/harness-ocr/backend/harness_ocr/commercial_reading.py",
+      "source_sha256": "dd0ed5f816812f0f3ffd06fd5ed59984361681cf2b4c61459c7a230f8226cebc",
+      "extracted_sha256": "dd0ed5f816812f0f3ffd06fd5ed59984361681cf2b4c61459c7a230f8226cebc",
+      "unchanged": true,
+      "source_lf_sha256": "dd0ed5f816812f0f3ffd06fd5ed59984361681cf2b4c61459c7a230f8226cebc",
+      "byte_identical": true
+    },
+    "backend/harness_ocr/compact_reading.py": {
+      "source": "integrations/harness-ocr/backend/harness_ocr/compact_reading.py",
+      "source_sha256": "6a7615b24bb1f3c17ca4b249c9d537f45b34bbaa4811347c5ebd9a04abb02797",
+      "extracted_sha256": "6a7615b24bb1f3c17ca4b249c9d537f45b34bbaa4811347c5ebd9a04abb02797",
+      "unchanged": true,
+      "source_lf_sha256": "6a7615b24bb1f3c17ca4b249c9d537f45b34bbaa4811347c5ebd9a04abb02797",
+      "byte_identical": true
+    },
+    "backend/harness_ocr/config.py": {
+      "source": "integrations/harness-ocr/backend/harness_ocr/config.py",
+      "source_sha256": "f3d24ba19fccbea7b3ebcf84a29d5bdcff3d944de7a3832b578700645714681d",
+      "extracted_sha256": "f3d24ba19fccbea7b3ebcf84a29d5bdcff3d944de7a3832b578700645714681d",
+      "unchanged": true,
+      "source_lf_sha256": "f3d24ba19fccbea7b3ebcf84a29d5bdcff3d944de7a3832b578700645714681d",
+      "byte_identical": true
+    },
+    "backend/harness_ocr/drafts.py": {
+      "source": "integrations/harness-ocr/backend/harness_ocr/drafts.py",
+      "source_sha256": "9ba45c85052c0e8e3a7b252f06f4a32dca3a91b8de8238714f3031180ac731cc",
+      "extracted_sha256": "9ba45c85052c0e8e3a7b252f06f4a32dca3a91b8de8238714f3031180ac731cc",
+      "unchanged": true,
+      "source_lf_sha256": "9ba45c85052c0e8e3a7b252f06f4a32dca3a91b8de8238714f3031180ac731cc",
+      "byte_identical": true
+    },
+    "backend/harness_ocr/fast_pipeline.py": {
+      "source": "integrations/harness-ocr/backend/harness_ocr/fast_pipeline.py",
+      "source_sha256": "af43dc29a424b4e819e075d8bbd8619b6e0cbde62b4d25cfbedcd05e454ac52e",
+      "extracted_sha256": "af43dc29a424b4e819e075d8bbd8619b6e0cbde62b4d25cfbedcd05e454ac52e",
+      "unchanged": true,
+      "source_lf_sha256": "af43dc29a424b4e819e075d8bbd8619b6e0cbde62b4d25cfbedcd05e454ac52e",
+      "byte_identical": true
+    },
+    "backend/harness_ocr/fast_reading.py": {
+      "source": "integrations/harness-ocr/backend/harness_ocr/fast_reading.py",
+      "source_sha256": "6f479f3fb111683b16701c92bd8965caa93df2493c8d41499b50ffd0ecc0b57c",
+      "extracted_sha256": "6f479f3fb111683b16701c92bd8965caa93df2493c8d41499b50ffd0ecc0b57c",
+      "unchanged": true,
+      "source_lf_sha256": "6f479f3fb111683b16701c92bd8965caa93df2493c8d41499b50ffd0ecc0b57c",
+      "byte_identical": true
+    },
+    "backend/harness_ocr/image_transport.py": {
+      "source": "integrations/harness-ocr/backend/harness_ocr/image_transport.py",
+      "source_sha256": "d9b209038dfb1597721aa03eaf4b4885242909cbf11cfcdda8ab4105bd8938d2",
+      "extracted_sha256": "d9b209038dfb1597721aa03eaf4b4885242909cbf11cfcdda8ab4105bd8938d2",
+      "unchanged": true,
+      "source_lf_sha256": "d9b209038dfb1597721aa03eaf4b4885242909cbf11cfcdda8ab4105bd8938d2",
+      "byte_identical": true
+    },
+    "backend/harness_ocr/literal_profiles.py": {
+      "source": "integrations/harness-ocr/backend/harness_ocr/literal_profiles.py",
+      "source_sha256": "3608d0b02850a43d70917ad6e0bf05c6c32c6dbce9c0cd5f822c3626282bb9af",
+      "extracted_sha256": "3608d0b02850a43d70917ad6e0bf05c6c32c6dbce9c0cd5f822c3626282bb9af",
+      "unchanged": true,
+      "source_lf_sha256": "3608d0b02850a43d70917ad6e0bf05c6c32c6dbce9c0cd5f822c3626282bb9af",
+      "byte_identical": true
+    },
+    "backend/harness_ocr/local_capacity.py": {
+      "source": "integrations/harness-ocr/backend/harness_ocr/local_capacity.py",
+      "source_sha256": "be2cebd2f43068f1f3f8cc82eeacbc6f270a3961da5403010e8ca30c2fc97652",
+      "extracted_sha256": "be2cebd2f43068f1f3f8cc82eeacbc6f270a3961da5403010e8ca30c2fc97652",
+      "unchanged": true,
+      "source_lf_sha256": "be2cebd2f43068f1f3f8cc82eeacbc6f270a3961da5403010e8ca30c2fc97652",
+      "byte_identical": true
+    },
+    "backend/harness_ocr/model_client.py": {
+      "source": "integrations/harness-ocr/backend/harness_ocr/model_client.py",
+      "source_sha256": "4592d4813fcb424b5fb8dd339f887af991dfaf9030cabc17580db77322f1c27d",
+      "extracted_sha256": "4592d4813fcb424b5fb8dd339f887af991dfaf9030cabc17580db77322f1c27d",
+      "unchanged": true,
+      "source_lf_sha256": "4592d4813fcb424b5fb8dd339f887af991dfaf9030cabc17580db77322f1c27d",
+      "byte_identical": true
+    },
+    "backend/harness_ocr/ocr_models.py": {
+      "source": "integrations/harness-ocr/backend/harness_ocr/ocr_models.py",
+      "source_sha256": "7460393a596e126b93082611550e759ad1b3560638ca6ef0237213517b3de653",
+      "extracted_sha256": "73e8718656203abca8b824e61099608008715dc910a5dbcc16bebf1b4e4ff20c",
+      "unchanged": true,
+      "source_lf_sha256": "73e8718656203abca8b824e61099608008715dc910a5dbcc16bebf1b4e4ff20c",
+      "byte_identical": false
+    },
+    "backend/harness_ocr/ocr_tools.py": {
+      "source": "integrations/harness-ocr/backend/harness_ocr/ocr_tools.py",
+      "source_sha256": "b59cabb6cb89de3656ac7036a3d728f3012b17b98c6427209802a03a04f3a2cd",
+      "extracted_sha256": "b59cabb6cb89de3656ac7036a3d728f3012b17b98c6427209802a03a04f3a2cd",
+      "unchanged": true,
+      "source_lf_sha256": "b59cabb6cb89de3656ac7036a3d728f3012b17b98c6427209802a03a04f3a2cd",
+      "byte_identical": true
+    },
+    "backend/harness_ocr/organization_components.py": {
+      "source": "integrations/harness-ocr/backend/harness_ocr/organization_components.py",
+      "source_sha256": "a292231876f8953f074b7dae1ba8adbe5b25c90c9db73f3336d3b23c8d50ca52",
+      "extracted_sha256": "a292231876f8953f074b7dae1ba8adbe5b25c90c9db73f3336d3b23c8d50ca52",
+      "unchanged": true,
+      "source_lf_sha256": "a292231876f8953f074b7dae1ba8adbe5b25c90c9db73f3336d3b23c8d50ca52",
+      "byte_identical": true
+    },
+    "backend/harness_ocr/preparation.py": {
+      "source": "integrations/harness-ocr/backend/harness_ocr/preparation.py",
+      "source_sha256": "304c5ea8b8f82ed2fa91c2a4d2f8959e57c8e44cf4eb206cb75bf85a50aa043f",
+      "extracted_sha256": "a664825a22bc6372b4ea8c88a95c218073fe29258d08e7c0efa749a06a639406",
+      "unchanged": true,
+      "source_lf_sha256": "a664825a22bc6372b4ea8c88a95c218073fe29258d08e7c0efa749a06a639406",
+      "byte_identical": false
+    },
+    "backend/harness_ocr/preprocessing.py": {
+      "source": "integrations/harness-ocr/backend/harness_ocr/preprocessing.py",
+      "source_sha256": "dff1b65d4b9bd9f467644a7be18f8dc5274a8529939df96df200f32d04a3e200",
+      "extracted_sha256": "dff1b65d4b9bd9f467644a7be18f8dc5274a8529939df96df200f32d04a3e200",
+      "unchanged": true,
+      "source_lf_sha256": "dff1b65d4b9bd9f467644a7be18f8dc5274a8529939df96df200f32d04a3e200",
+      "byte_identical": true
+    },
+    "backend/harness_ocr/profiles.py": {
+      "source": "integrations/harness-ocr/backend/harness_ocr/profiles.py",
+      "source_sha256": "7c4e15d81f47ac786d654cdbe674c01a9d83a2a615862fa0133c700022909949",
+      "extracted_sha256": "7c4e15d81f47ac786d654cdbe674c01a9d83a2a615862fa0133c700022909949",
+      "unchanged": true,
+      "source_lf_sha256": "7c4e15d81f47ac786d654cdbe674c01a9d83a2a615862fa0133c700022909949",
+      "byte_identical": true
+    },
+    "backend/harness_ocr/reader_recovery.py": {
+      "source": "integrations/harness-ocr/backend/harness_ocr/reader_recovery.py",
+      "source_sha256": "dbd60495fb379b60442aeb6cc615caaff95ec1dca8ffe0c26fc66d18405437f8",
+      "extracted_sha256": "dbd60495fb379b60442aeb6cc615caaff95ec1dca8ffe0c26fc66d18405437f8",
+      "unchanged": true,
+      "source_lf_sha256": "dbd60495fb379b60442aeb6cc615caaff95ec1dca8ffe0c26fc66d18405437f8",
+      "byte_identical": true
+    },
+    "backend/harness_ocr/reader_repetition.py": {
+      "source": "integrations/harness-ocr/backend/harness_ocr/reader_repetition.py",
+      "source_sha256": "fa7f209282f5851d15d0a4fa5f8c8ad3a60078724321025181eff93fc9ffc347",
+      "extracted_sha256": "fa7f209282f5851d15d0a4fa5f8c8ad3a60078724321025181eff93fc9ffc347",
+      "unchanged": true,
+      "source_lf_sha256": "fa7f209282f5851d15d0a4fa5f8c8ad3a60078724321025181eff93fc9ffc347",
+      "byte_identical": true
+    },
+    "backend/harness_ocr/reading_bindings.py": {
+      "source": "integrations/harness-ocr/backend/harness_ocr/reading_bindings.py",
+      "source_sha256": "9ba81f7f25af7921364bdd058f29c49c78b5ab961f9485fc9b2a4cf3eda311d7",
+      "extracted_sha256": "9ba81f7f25af7921364bdd058f29c49c78b5ab961f9485fc9b2a4cf3eda311d7",
+      "unchanged": true,
+      "source_lf_sha256": "9ba81f7f25af7921364bdd058f29c49c78b5ab961f9485fc9b2a4cf3eda311d7",
+      "byte_identical": true
+    },
+    "backend/harness_ocr/results.py": {
+      "source": "integrations/harness-ocr/backend/harness_ocr/results.py",
+      "source_sha256": "42dcdc3f173015a58420c9e938507579c5c96eac40f9ee17d7baed99cd598e2c",
+      "extracted_sha256": "42dcdc3f173015a58420c9e938507579c5c96eac40f9ee17d7baed99cd598e2c",
+      "unchanged": true,
+      "source_lf_sha256": "42dcdc3f173015a58420c9e938507579c5c96eac40f9ee17d7baed99cd598e2c",
+      "byte_identical": true
+    },
+    "backend/harness_ocr/runtime.py": {
+      "source": "integrations/harness-ocr/backend/harness_ocr/runtime.py",
+      "source_sha256": "87dc08f82ced5e74bf98057dae48aa83de09ddc3884e8a184174a1e5bb92f1ad",
+      "extracted_sha256": "a942f38ae5f020f82d6c1f9dca1be55e9a0ceb9388c2d59760d55c683c6744aa",
+      "unchanged": false,
+      "source_lf_sha256": "87dc08f82ced5e74bf98057dae48aa83de09ddc3884e8a184174a1e5bb92f1ad",
+      "byte_identical": false
+    },
+    "backend/harness_ocr/saved_verification.py": {
+      "source": "integrations/harness-ocr/backend/harness_ocr/saved_verification.py",
+      "source_sha256": "3770cd297b078600dbbb115c26b9b939153c61a65270ca1bb438457f01199d96",
+      "extracted_sha256": "3770cd297b078600dbbb115c26b9b939153c61a65270ca1bb438457f01199d96",
+      "unchanged": true,
+      "source_lf_sha256": "3770cd297b078600dbbb115c26b9b939153c61a65270ca1bb438457f01199d96",
+      "byte_identical": true
+    },
+    "backend/harness_ocr/semantic_guard.py": {
+      "source": "integrations/harness-ocr/backend/harness_ocr/semantic_guard.py",
+      "source_sha256": "1428bd5ea8715e6d5964020ceef209a8cb1700f15e472557c1b65fc8bd54680c",
+      "extracted_sha256": "1428bd5ea8715e6d5964020ceef209a8cb1700f15e472557c1b65fc8bd54680c",
+      "unchanged": true,
+      "source_lf_sha256": "1428bd5ea8715e6d5964020ceef209a8cb1700f15e472557c1b65fc8bd54680c",
+      "byte_identical": true
+    },
+    "backend/harness_ocr/structured_primary_review.py": {
+      "source": "integrations/harness-ocr/backend/harness_ocr/structured_primary_review.py",
+      "source_sha256": "fceb10c51f514675586d2e2bf43058a0584255f648c85b2c223ea4d21289410a",
+      "extracted_sha256": "fceb10c51f514675586d2e2bf43058a0584255f648c85b2c223ea4d21289410a",
+      "unchanged": true,
+      "source_lf_sha256": "fceb10c51f514675586d2e2bf43058a0584255f648c85b2c223ea4d21289410a",
+      "byte_identical": true
+    },
+    "backend/harness_ocr/structured_projection.py": {
+      "source": "integrations/harness-ocr/backend/harness_ocr/structured_projection.py",
+      "source_sha256": "5222179d4610991d1d16be207c8303b34a29081116005363d80690d858b45f1d",
+      "extracted_sha256": "5222179d4610991d1d16be207c8303b34a29081116005363d80690d858b45f1d",
+      "unchanged": true,
+      "source_lf_sha256": "5222179d4610991d1d16be207c8303b34a29081116005363d80690d858b45f1d",
+      "byte_identical": true
+    },
+    "backend/harness_ocr/targeted_review.py": {
+      "source": "integrations/harness-ocr/backend/harness_ocr/targeted_review.py",
+      "source_sha256": "0beed6440570672eace2798d66c848ecdd245bffac4029f995770f744fed5d73",
+      "extracted_sha256": "07ebaeb929a1557e3e3d497ed70937651bc8af4c23e9cab5381e6b57c54ee370",
+      "unchanged": true,
+      "source_lf_sha256": "07ebaeb929a1557e3e3d497ed70937651bc8af4c23e9cab5381e6b57c54ee370",
+      "byte_identical": false
+    },
+    "backend/harness_ocr/three_model_verification.py": {
+      "source": "integrations/harness-ocr/backend/harness_ocr/three_model_verification.py",
+      "source_sha256": "e5049565a5addc64f7efe4b4c9d3f1041cf36802fbc0bef5d0dace53a8c8f314",
+      "extracted_sha256": "d10fc954a13810db9b3acdaeb8cbd140b45ebbaac70a1c7c36e22455f9ddf623",
+      "unchanged": true,
+      "source_lf_sha256": "d10fc954a13810db9b3acdaeb8cbd140b45ebbaac70a1c7c36e22455f9ddf623",
+      "byte_identical": false
+    },
+    "backend/harness_ocr/tool_transport.py": {
+      "source": "integrations/harness-ocr/backend/harness_ocr/tool_transport.py",
+      "source_sha256": "107e23b850ffb384e10a8c502c8d140fbb9c6eef29ad111cdf737583e89e4f5f",
+      "extracted_sha256": "107e23b850ffb384e10a8c502c8d140fbb9c6eef29ad111cdf737583e89e4f5f",
+      "unchanged": true,
+      "source_lf_sha256": "107e23b850ffb384e10a8c502c8d140fbb9c6eef29ad111cdf737583e89e4f5f",
+      "byte_identical": true
+    },
+    "backend/harness_ocr/value_structure.py": {
+      "source": "integrations/harness-ocr/backend/harness_ocr/value_structure.py",
+      "source_sha256": "8f6131572f9b848a7bb6a6d0cd5a2d64e611c254d007e8bbcb33f9a2e65d2f7d",
+      "extracted_sha256": "8f6131572f9b848a7bb6a6d0cd5a2d64e611c254d007e8bbcb33f9a2e65d2f7d",
+      "unchanged": true,
+      "source_lf_sha256": "8f6131572f9b848a7bb6a6d0cd5a2d64e611c254d007e8bbcb33f9a2e65d2f7d",
+      "byte_identical": true
+    },
+    "backend/harness_ocr/verification_constraints.py": {
+      "source": "integrations/harness-ocr/backend/harness_ocr/verification_constraints.py",
+      "source_sha256": "ef0543539bdcffbdbbda83d1328cde1173db1a1bd30ad41b5a8cf65986c83327",
+      "extracted_sha256": "ef0543539bdcffbdbbda83d1328cde1173db1a1bd30ad41b5a8cf65986c83327",
+      "unchanged": true,
+      "source_lf_sha256": "ef0543539bdcffbdbbda83d1328cde1173db1a1bd30ad41b5a8cf65986c83327",
+      "byte_identical": true
+    },
+    "backend/harness_ocr/verification_core.py": {
+      "source": "integrations/harness-ocr/backend/harness_ocr/verification_core.py",
+      "source_sha256": "c79043de663697f02abed28366b8cdc2c88847c13c50804f76982ca43c07e13d",
+      "extracted_sha256": "4bfa12e9e36ac6fabf59e119a9473ec2c6fab59c46fe6cfae1451f0c5f1e5e9b",
+      "unchanged": true,
+      "source_lf_sha256": "4bfa12e9e36ac6fabf59e119a9473ec2c6fab59c46fe6cfae1451f0c5f1e5e9b",
+      "byte_identical": false
+    },
+    "backend/harness_ocr/verification_evidence.py": {
+      "source": "integrations/harness-ocr/backend/harness_ocr/verification_evidence.py",
+      "source_sha256": "1cec41539fcf74894d3cc474747dca5b3590cad7cd8874ce4c3b142d12314341",
+      "extracted_sha256": "30920923c054112264d6717f72c60008a9681a978341815eff5c57dbdf2dc7e9",
+      "unchanged": true,
+      "source_lf_sha256": "30920923c054112264d6717f72c60008a9681a978341815eff5c57dbdf2dc7e9",
+      "byte_identical": false
+    },
+    "backend/harness_ocr/verification_projection.py": {
+      "source": "integrations/harness-ocr/backend/harness_ocr/verification_projection.py",
+      "source_sha256": "5dbb65d45a407ca8cb60f7e78d236f8f8b72fb9ee20563fd988afa1f7c5eda49",
+      "extracted_sha256": "1844fe70c017e3412bf330bb3bb68f5dab4fdf126b4844d49f3fb18aa279f532",
+      "unchanged": true,
+      "source_lf_sha256": "1844fe70c017e3412bf330bb3bb68f5dab4fdf126b4844d49f3fb18aa279f532",
+      "byte_identical": false
+    },
+    "backend/harness_ocr/verification_quick.py": {
+      "source": "integrations/harness-ocr/backend/harness_ocr/verification_quick.py",
+      "source_sha256": "1b5b5672df6cc3ec05b66126fb211b24df68697867ebcf4b7ddbee6a4ed1e229",
+      "extracted_sha256": "1b5b5672df6cc3ec05b66126fb211b24df68697867ebcf4b7ddbee6a4ed1e229",
+      "unchanged": true,
+      "source_lf_sha256": "1b5b5672df6cc3ec05b66126fb211b24df68697867ebcf4b7ddbee6a4ed1e229",
+      "byte_identical": true
+    },
+    "backend/harness_ocr/verification_regions.py": {
+      "source": "integrations/harness-ocr/backend/harness_ocr/verification_regions.py",
+      "source_sha256": "eb17869871abd5f6957dbe54fa0cd73d00df725554f9ee912676ab7bca8e110a",
+      "extracted_sha256": "c5f1958093b7d2e02a53afec481f243e48c93e4f43d46573c41132997dfe097b",
+      "unchanged": true,
+      "source_lf_sha256": "c5f1958093b7d2e02a53afec481f243e48c93e4f43d46573c41132997dfe097b",
+      "byte_identical": false
+    },
+    "backend/harness_ocr/verification_scope.py": {
+      "source": "integrations/harness-ocr/backend/harness_ocr/verification_scope.py",
+      "source_sha256": "71270cb5d4de63452d91a4010d802126b21c9076f643a7cdedea1926a4e1ffb7",
+      "extracted_sha256": "71270cb5d4de63452d91a4010d802126b21c9076f643a7cdedea1926a4e1ffb7",
+      "unchanged": true,
+      "source_lf_sha256": "71270cb5d4de63452d91a4010d802126b21c9076f643a7cdedea1926a4e1ffb7",
+      "byte_identical": true
+    },
+    "backend/harness_ocr/visual_regions.py": {
+      "source": "integrations/harness-ocr/backend/harness_ocr/visual_regions.py",
+      "source_sha256": "8250ce5457c48e07b5c02e6b6d94016442bb319c8434ad28eb1bd2d0d66b1b2d",
+      "extracted_sha256": "8250ce5457c48e07b5c02e6b6d94016442bb319c8434ad28eb1bd2d0d66b1b2d",
+      "unchanged": true,
+      "source_lf_sha256": "8250ce5457c48e07b5c02e6b6d94016442bb319c8434ad28eb1bd2d0d66b1b2d",
+      "byte_identical": true
+    },
+    "backend/harness_ocr/visual_review.py": {
+      "source": "integrations/harness-ocr/backend/harness_ocr/visual_review.py",
+      "source_sha256": "e7f673c16b9ff3adc529f0d241aafad34992d4ec649352169247f68df7625c7f",
+      "extracted_sha256": "e7f673c16b9ff3adc529f0d241aafad34992d4ec649352169247f68df7625c7f",
+      "unchanged": true,
+      "source_lf_sha256": "e7f673c16b9ff3adc529f0d241aafad34992d4ec649352169247f68df7625c7f",
+      "byte_identical": true
+    },
+    "backend/harness_ocr/workbench.py": {
+      "source": "integrations/harness-ocr/backend/harness_ocr/workbench.py",
+      "source_sha256": "43e027cbd0032828229d318e17dc04206f4d7222a011fb4679e6990d6f557b63",
+      "extracted_sha256": "333f63ff54fa2016608ab08d96b2cb6b55428659d917f84c0ca6d46d67c0c78a",
+      "unchanged": false,
+      "source_lf_sha256": "f3c37e4c81b04db2bc3df500cd6f25f7192e1c2117a5e5c1300d3b4424d94c73",
+      "byte_identical": false
+    },
+    "backend/harness_ocr/__init__.py": {
+      "source": "integrations/harness-ocr/backend/harness_ocr/__init__.py",
+      "source_sha256": "fa7a3a9551078e8956d18f86e3dccc2b49f8064783f155aee3bf1e600bb630f0",
+      "extracted_sha256": "cb02c63eea2952c793ad4a8132785af96376a9e954ac8cc6e1f5ca3d3e7d7bc0",
+      "unchanged": true,
+      "source_lf_sha256": "cb02c63eea2952c793ad4a8132785af96376a9e954ac8cc6e1f5ca3d3e7d7bc0",
+      "byte_identical": false
+    },
+    "backend/harness_ocr/documents/bridge.py": {
+      "source": "integrations/harness-ocr/backend/harness_ocr/documents/bridge.py",
+      "source_sha256": "5776a4e8f5dbb6795a9d8743f2d727dfe14e6531f9f5efbaf06eb609476cb524",
+      "extracted_sha256": "5776a4e8f5dbb6795a9d8743f2d727dfe14e6531f9f5efbaf06eb609476cb524",
+      "unchanged": true,
+      "source_lf_sha256": "5776a4e8f5dbb6795a9d8743f2d727dfe14e6531f9f5efbaf06eb609476cb524",
+      "byte_identical": true
+    },
+    "backend/harness_ocr/documents/certificate_components.py": {
+      "source": "integrations/harness-ocr/backend/harness_ocr/documents/certificate_components.py",
+      "source_sha256": "bfe1499086cd99d01aca5c11ef4018e48d8673ec281f753f6fb0acf8c63ad2f0",
+      "extracted_sha256": "bfe1499086cd99d01aca5c11ef4018e48d8673ec281f753f6fb0acf8c63ad2f0",
+      "unchanged": true,
+      "source_lf_sha256": "bfe1499086cd99d01aca5c11ef4018e48d8673ec281f753f6fb0acf8c63ad2f0",
+      "byte_identical": true
+    },
+    "backend/harness_ocr/documents/commercial_insurance.py": {
+      "source": "integrations/harness-ocr/backend/harness_ocr/documents/commercial_insurance.py",
+      "source_sha256": "d6b89a4b8f388f98527a993742904860e86b5ed85a315637abe200407f0171d3",
+      "extracted_sha256": "d6b89a4b8f388f98527a993742904860e86b5ed85a315637abe200407f0171d3",
+      "unchanged": true,
+      "source_lf_sha256": "d6b89a4b8f388f98527a993742904860e86b5ed85a315637abe200407f0171d3",
+      "byte_identical": true
+    },
+    "backend/harness_ocr/documents/compulsory_insurance.py": {
+      "source": "integrations/harness-ocr/backend/harness_ocr/documents/compulsory_insurance.py",
+      "source_sha256": "05e51632a12193d7f880c43451d71d60b20b4aa6407153d8f53988e17fb8a5e5",
+      "extracted_sha256": "05e51632a12193d7f880c43451d71d60b20b4aa6407153d8f53988e17fb8a5e5",
+      "unchanged": true,
+      "source_lf_sha256": "05e51632a12193d7f880c43451d71d60b20b4aa6407153d8f53988e17fb8a5e5",
+      "byte_identical": true
+    },
+    "backend/harness_ocr/documents/evidence.py": {
+      "source": "integrations/harness-ocr/backend/harness_ocr/documents/evidence.py",
+      "source_sha256": "109750bdf8a1c80e44141788141a1f3ee56b38c45a3d3787e25e23bc77f83ba6",
+      "extracted_sha256": "109750bdf8a1c80e44141788141a1f3ee56b38c45a3d3787e25e23bc77f83ba6",
+      "unchanged": true,
+      "source_lf_sha256": "109750bdf8a1c80e44141788141a1f3ee56b38c45a3d3787e25e23bc77f83ba6",
+      "byte_identical": true
+    },
+    "backend/harness_ocr/documents/fixed_fields.py": {
+      "source": "integrations/harness-ocr/backend/harness_ocr/documents/fixed_fields.py",
+      "source_sha256": "8d0b3bdbbf43da8db68f25be6855720cc1073853a191187a1f25a997fa769891",
+      "extracted_sha256": "8d0b3bdbbf43da8db68f25be6855720cc1073853a191187a1f25a997fa769891",
+      "unchanged": true,
+      "source_lf_sha256": "8d0b3bdbbf43da8db68f25be6855720cc1073853a191187a1f25a997fa769891",
+      "byte_identical": true
+    },
+    "backend/harness_ocr/documents/invoice_checks.py": {
+      "source": "integrations/harness-ocr/backend/harness_ocr/documents/invoice_checks.py",
+      "source_sha256": "758c6ed0169edeb4b8ea1125c827e52b2f142ccd8c71ac02a2457f00d2e03ca5",
+      "extracted_sha256": "758c6ed0169edeb4b8ea1125c827e52b2f142ccd8c71ac02a2457f00d2e03ca5",
+      "unchanged": true,
+      "source_lf_sha256": "758c6ed0169edeb4b8ea1125c827e52b2f142ccd8c71ac02a2457f00d2e03ca5",
+      "byte_identical": true
+    },
+    "backend/harness_ocr/documents/invoice_mapping.py": {
+      "source": "integrations/harness-ocr/backend/harness_ocr/documents/invoice_mapping.py",
+      "source_sha256": "5c6ef3c55944a5d236db211ebd8503044b63d4c63f31d0dd77603d6003ac1a9d",
+      "extracted_sha256": "5c6ef3c55944a5d236db211ebd8503044b63d4c63f31d0dd77603d6003ac1a9d",
+      "unchanged": true,
+      "source_lf_sha256": "5c6ef3c55944a5d236db211ebd8503044b63d4c63f31d0dd77603d6003ac1a9d",
+      "byte_identical": true
+    },
+    "backend/harness_ocr/documents/labels.py": {
+      "source": "integrations/harness-ocr/backend/harness_ocr/documents/labels.py",
+      "source_sha256": "e01e2599bb283056a4e6ca11b50e25e33fe211d5e977ec22ef9e7b78e99de430",
+      "extracted_sha256": "e01e2599bb283056a4e6ca11b50e25e33fe211d5e977ec22ef9e7b78e99de430",
+      "unchanged": true,
+      "source_lf_sha256": "e01e2599bb283056a4e6ca11b50e25e33fe211d5e977ec22ef9e7b78e99de430",
+      "byte_identical": true
+    },
+    "backend/harness_ocr/documents/registration.py": {
+      "source": "integrations/harness-ocr/backend/harness_ocr/documents/registration.py",
+      "source_sha256": "78a981339c867c0c741e7234f2c6dc758b464e3c63664f851392ba659b8716ed",
+      "extracted_sha256": "78a981339c867c0c741e7234f2c6dc758b464e3c63664f851392ba659b8716ed",
+      "unchanged": true,
+      "source_lf_sha256": "78a981339c867c0c741e7234f2c6dc758b464e3c63664f851392ba659b8716ed",
+      "byte_identical": true
+    },
+    "backend/harness_ocr/documents/rules.py": {
+      "source": "integrations/harness-ocr/backend/harness_ocr/documents/rules.py",
+      "source_sha256": "424c0343ec66827b11b5f55f58f0391bb620d12724a9525b941b78d90cc24edf",
+      "extracted_sha256": "424c0343ec66827b11b5f55f58f0391bb620d12724a9525b941b78d90cc24edf",
+      "unchanged": true,
+      "source_lf_sha256": "424c0343ec66827b11b5f55f58f0391bb620d12724a9525b941b78d90cc24edf",
+      "byte_identical": true
+    },
+    "backend/harness_ocr/documents/schemas.py": {
+      "source": "integrations/harness-ocr/backend/harness_ocr/documents/schemas.py",
+      "source_sha256": "8e4aaf2c054bf507aea7707c1a57988a6482042a3518af86f017230d2246ad2b",
+      "extracted_sha256": "8e4aaf2c054bf507aea7707c1a57988a6482042a3518af86f017230d2246ad2b",
+      "unchanged": true,
+      "source_lf_sha256": "8e4aaf2c054bf507aea7707c1a57988a6482042a3518af86f017230d2246ad2b",
+      "byte_identical": true
+    },
+    "backend/harness_ocr/documents/schemas_fixed.py": {
+      "source": "integrations/harness-ocr/backend/harness_ocr/documents/schemas_fixed.py",
+      "source_sha256": "a8686b925a20f588f9e819ace1355891cc798d0747798d36a6d8311533e4ee8e",
+      "extracted_sha256": "08760fe08e328c8e8cbd4db543dda155dc805be93de7a27c1b83f8ecae5b503e",
+      "unchanged": true,
+      "source_lf_sha256": "08760fe08e328c8e8cbd4db543dda155dc805be93de7a27c1b83f8ecae5b503e",
+      "byte_identical": false
+    },
+    "backend/harness_ocr/documents/validation.py": {
+      "source": "integrations/harness-ocr/backend/harness_ocr/documents/validation.py",
+      "source_sha256": "266628bc7fbc39db30d03bd8ad118e6b616defa2e6f7ea0c8af4f2abfe737bbf",
+      "extracted_sha256": "266628bc7fbc39db30d03bd8ad118e6b616defa2e6f7ea0c8af4f2abfe737bbf",
+      "unchanged": true,
+      "source_lf_sha256": "266628bc7fbc39db30d03bd8ad118e6b616defa2e6f7ea0c8af4f2abfe737bbf",
+      "byte_identical": true
+    },
+    "backend/harness_ocr/documents/__init__.py": {
+      "source": "integrations/harness-ocr/backend/harness_ocr/documents/__init__.py",
+      "source_sha256": "0ab44d48f5f8da7d1e8e588d6b66a04aaa7fd6a7350da1d559d3667e2f29b117",
+      "extracted_sha256": "0ab44d48f5f8da7d1e8e588d6b66a04aaa7fd6a7350da1d559d3667e2f29b117",
+      "unchanged": true,
+      "source_lf_sha256": "0ab44d48f5f8da7d1e8e588d6b66a04aaa7fd6a7350da1d559d3667e2f29b117",
+      "byte_identical": true
+    },
+    "backend/harness_ocr/documents/field_schemas/__init__.py": {
+      "source": "integrations/harness-ocr/backend/harness_ocr/documents/field_schemas/__init__.py",
+      "source_sha256": "428a9e10f038a06f6e609c6c3c5c4eabd26a9840194ecc16ffb4de33cc647706",
+      "extracted_sha256": "428a9e10f038a06f6e609c6c3c5c4eabd26a9840194ecc16ffb4de33cc647706",
+      "unchanged": true,
+      "source_lf_sha256": "428a9e10f038a06f6e609c6c3c5c4eabd26a9840194ecc16ffb4de33cc647706",
+      "byte_identical": true
+    },
+    "backend/harness_ocr/providers/base.py": {
+      "source": "integrations/harness-ocr/backend/harness_ocr/providers/base.py",
+      "source_sha256": "fa08b4113ef9aeddb6a19acd783c16c1167622d6732eaa4d036932f3fba009f7",
+      "extracted_sha256": "fa08b4113ef9aeddb6a19acd783c16c1167622d6732eaa4d036932f3fba009f7",
+      "unchanged": true,
+      "source_lf_sha256": "fa08b4113ef9aeddb6a19acd783c16c1167622d6732eaa4d036932f3fba009f7",
+      "byte_identical": true
+    },
+    "backend/harness_ocr/providers/pp_ocrv6.py": {
+      "source": "integrations/harness-ocr/backend/harness_ocr/providers/pp_ocrv6.py",
+      "source_sha256": "b6bff28471994b519d321f8edaeee54aef840ca19dc5ca052294cd27a8e79b26",
+      "extracted_sha256": "8769d3d8ce17034b8371af766f91e190a2700ec1ed31dd2029d8f09a77d1a552",
+      "unchanged": true,
+      "source_lf_sha256": "8769d3d8ce17034b8371af766f91e190a2700ec1ed31dd2029d8f09a77d1a552",
+      "byte_identical": false
+    },
+    "backend/harness_ocr/providers/__init__.py": {
+      "source": "integrations/harness-ocr/backend/harness_ocr/providers/__init__.py",
+      "source_sha256": "0ca17a6e74794e630fb2422eb69ea560ef9f814283302d9ec1d1d63790e0b27f",
+      "extracted_sha256": "4f81bf9e3f66f593ad0d685219ab3e95e9a4b50aa5499014174888acc816b3f2",
+      "unchanged": true,
+      "source_lf_sha256": "4f81bf9e3f66f593ad0d685219ab3e95e9a4b50aa5499014174888acc816b3f2",
+      "byte_identical": false
+    },
+    "backend/harness_ocr/static/commercial-api.html": {
+      "source": "integrations/harness-ocr/backend/harness_ocr/static/commercial-api.html",
+      "source_sha256": "d5d0140e02c693070763ecd7727bb40c79e7f1ef5529f10758511048432af149",
+      "extracted_sha256": "15bbff23bca271d4034a1e0fae265706dccc0482439e3cc365619dbca469fb27",
+      "unchanged": true,
+      "source_lf_sha256": "15bbff23bca271d4034a1e0fae265706dccc0482439e3cc365619dbca469fb27",
+      "byte_identical": false
+    },
+    "config/commercial_direct24_prompt.json": {
+      "source": "integrations/harness-ocr/config/commercial_direct24_prompt.json",
+      "source_sha256": "7733dc352be220eb8ae0208035698217069eec0ef0380cbd6607b0ad4aa89ae1",
+      "extracted_sha256": "db75de5d009ac9ba564df17d236471867da1e473587f3d199777c96a85ae61f8",
+      "unchanged": true,
+      "source_lf_sha256": "db75de5d009ac9ba564df17d236471867da1e473587f3d199777c96a85ae61f8",
+      "byte_identical": false
+    },
+    "config/label_aliases.json": {
+      "source": "integrations/harness-ocr/config/label_aliases.json",
+      "source_sha256": "02d7ea116389f9bd22cd938c95d22ce1fd0350c212fdbd97314d4e616423a062",
+      "extracted_sha256": "02d7ea116389f9bd22cd938c95d22ce1fd0350c212fdbd97314d4e616423a062",
+      "unchanged": true,
+      "source_lf_sha256": "02d7ea116389f9bd22cd938c95d22ce1fd0350c212fdbd97314d4e616423a062",
+      "byte_identical": true
+    },
+    "config/settings.commercial.local35b.json": {
+      "source": "integrations/harness-ocr/config/settings.commercial.local35b.json",
+      "source_sha256": "7461e48cb27ec5da9f25de207df1c15eede48234f20907c6b30cb19fe406b288",
+      "extracted_sha256": "09f0ea27933f5c0694ae0bd2120f36b2bbe1ad77f57be1fa14a55386975da995",
+      "unchanged": true,
+      "source_lf_sha256": "09f0ea27933f5c0694ae0bd2120f36b2bbe1ad77f57be1fa14a55386975da995",
+      "byte_identical": false
+    },
+    "config/business_rules/commercial_insurance.yaml": {
+      "source": "integrations/harness-ocr/config/business_rules/commercial_insurance.yaml",
+      "source_sha256": "c6e2641dd27e7fd327725e7169dac5cc809ed1dc23878a91c2aee30463ee5d5a",
+      "extracted_sha256": "c6e2641dd27e7fd327725e7169dac5cc809ed1dc23878a91c2aee30463ee5d5a",
+      "unchanged": true,
+      "source_lf_sha256": "c6e2641dd27e7fd327725e7169dac5cc809ed1dc23878a91c2aee30463ee5d5a",
+      "byte_identical": true
+    },
+    "config/field_schemas/business_license.json": {
+      "source": "integrations/harness-ocr/config/field_schemas/business_license.json",
+      "source_sha256": "89f7d3ceef8dda0a7858f15349e97dcfb0278a2417aea5aeafec2e2abc059fc1",
+      "extracted_sha256": "89f7d3ceef8dda0a7858f15349e97dcfb0278a2417aea5aeafec2e2abc059fc1",
+      "unchanged": true,
+      "source_lf_sha256": "89f7d3ceef8dda0a7858f15349e97dcfb0278a2417aea5aeafec2e2abc059fc1",
+      "byte_identical": true
+    },
+    "config/field_schemas/commercial_insurance.json": {
+      "source": "integrations/harness-ocr/config/field_schemas/commercial_insurance.json",
+      "source_sha256": "a14d7cd59751fab0839b7c6ab6ea6eaa3166c467fda5154f3df4ecbc3957a7e7",
+      "extracted_sha256": "64e7c224aa83eb44ae13cbbca5cc2aab02f6ef6023d16ddeccc382ebd0dfc0a0",
+      "unchanged": true,
+      "source_lf_sha256": "64e7c224aa83eb44ae13cbbca5cc2aab02f6ef6023d16ddeccc382ebd0dfc0a0",
+      "byte_identical": false
+    },
+    "config/field_schemas/compulsory_insurance.json": {
+      "source": "integrations/harness-ocr/config/field_schemas/compulsory_insurance.json",
+      "source_sha256": "401f58298601f14bb8a79400eeb9d8d220bead4e01d49b267bb7643bd7455aa7",
+      "extracted_sha256": "401f58298601f14bb8a79400eeb9d8d220bead4e01d49b267bb7643bd7455aa7",
+      "unchanged": true,
+      "source_lf_sha256": "401f58298601f14bb8a79400eeb9d8d220bead4e01d49b267bb7643bd7455aa7",
+      "byte_identical": true
+    },
+    "config/field_schemas/registration_certificate.json": {
+      "source": "integrations/harness-ocr/config/field_schemas/registration_certificate.json",
+      "source_sha256": "8794a32caa98697fb9c4c2d079ccd53dd00d8653ceebec7f1c1ac20a6a2f8358",
+      "extracted_sha256": "8794a32caa98697fb9c4c2d079ccd53dd00d8653ceebec7f1c1ac20a6a2f8358",
+      "unchanged": true,
+      "source_lf_sha256": "8794a32caa98697fb9c4c2d079ccd53dd00d8653ceebec7f1c1ac20a6a2f8358",
+      "byte_identical": true
+    },
+    "config/field_schemas/vehicle_certificate.json": {
+      "source": "integrations/harness-ocr/config/field_schemas/vehicle_certificate.json",
+      "source_sha256": "d25f4d510e6bd4fc33d2a040888fd383af388a61780c7da1f44729ea238a1712",
+      "extracted_sha256": "d25f4d510e6bd4fc33d2a040888fd383af388a61780c7da1f44729ea238a1712",
+      "unchanged": true,
+      "source_lf_sha256": "d25f4d510e6bd4fc33d2a040888fd383af388a61780c7da1f44729ea238a1712",
+      "byte_identical": true
+    },
+    "config/field_schemas/vehicle_invoice.json": {
+      "source": "integrations/harness-ocr/config/field_schemas/vehicle_invoice.json",
+      "source_sha256": "b74a53772c02165ecdf8517a28e6a3048b468f5537dbcdad45bf376537da48c5",
+      "extracted_sha256": "b74a53772c02165ecdf8517a28e6a3048b468f5537dbcdad45bf376537da48c5",
+      "unchanged": true,
+      "source_lf_sha256": "b74a53772c02165ecdf8517a28e6a3048b468f5537dbcdad45bf376537da48c5",
+      "byte_identical": true
+    },
+    "config/settings.json": {
+      "source": "integrations/harness-ocr/config/settings.commercial.local35b.json",
+      "source_sha256": "7461e48cb27ec5da9f25de207df1c15eede48234f20907c6b30cb19fe406b288",
+      "extracted_sha256": "09f0ea27933f5c0694ae0bd2120f36b2bbe1ad77f57be1fa14a55386975da995",
+      "unchanged": true,
+      "source_lf_sha256": "09f0ea27933f5c0694ae0bd2120f36b2bbe1ad77f57be1fa14a55386975da995",
+      "byte_identical": false
+    },
+    "requirements.txt": {
+      "source": "integrations/harness-ocr/requirements-commercial.txt",
+      "source_sha256": "748baca4a48a915f05113e5b32408f5ce8d2e754328f5cd66967b5bf13799f57",
+      "extracted_sha256": "748baca4a48a915f05113e5b32408f5ce8d2e754328f5cd66967b5bf13799f57",
+      "unchanged": true,
+      "source_lf_sha256": "748baca4a48a915f05113e5b32408f5ce8d2e754328f5cd66967b5bf13799f57",
+      "byte_identical": true
+    },
+    "frontend/src/api.ts": {
+      "source": "integrations/harness-ocr/frontend/src/api.ts",
+      "source_sha256": "2c6d914156d9dcb7cc1f6ac2b4749c89c4c2a550430807fd7f092e272a5b0a43",
+      "extracted_sha256": "2c6d914156d9dcb7cc1f6ac2b4749c89c4c2a550430807fd7f092e272a5b0a43",
+      "unchanged": true,
+      "source_lf_sha256": "2c6d914156d9dcb7cc1f6ac2b4749c89c4c2a550430807fd7f092e272a5b0a43",
+      "byte_identical": true
+    },
+    "frontend/src/businessResult.module.css": {
+      "source": "integrations/harness-ocr/frontend/src/businessResult.module.css",
+      "source_sha256": "3753e061f3943f2a00034b397353fcd0264bb919b8c8971862ce82e3126ebbf2",
+      "extracted_sha256": "3753e061f3943f2a00034b397353fcd0264bb919b8c8971862ce82e3126ebbf2",
+      "unchanged": true,
+      "source_lf_sha256": "3753e061f3943f2a00034b397353fcd0264bb919b8c8971862ce82e3126ebbf2",
+      "byte_identical": true
+    },
+    "frontend/src/BusinessResult.tsx": {
+      "source": "integrations/harness-ocr/frontend/src/BusinessResult.tsx",
+      "source_sha256": "f6185d0a600139c64de284159083841cae13f88b1c846abb8e99381a3be1e234",
+      "extracted_sha256": "f6185d0a600139c64de284159083841cae13f88b1c846abb8e99381a3be1e234",
+      "unchanged": true,
+      "source_lf_sha256": "f6185d0a600139c64de284159083841cae13f88b1c846abb8e99381a3be1e234",
+      "byte_identical": true
+    },
+    "frontend/src/CommercialFields.tsx": {
+      "source": "integrations/harness-ocr/frontend/src/CommercialFields.tsx",
+      "source_sha256": "b4e2cd2d09c1f78c10dd8526133a3946b835a2c0f68607746d7452fb14750277",
+      "extracted_sha256": "60eca07548252d46b933da9c1aa8a318db660de510cab085deef158f744fefad",
+      "unchanged": true,
+      "source_lf_sha256": "60eca07548252d46b933da9c1aa8a318db660de510cab085deef158f744fefad",
+      "byte_identical": false
+    },
+    "frontend/src/commercialInsurance.module.css": {
+      "source": "integrations/harness-ocr/frontend/src/commercialInsurance.module.css",
+      "source_sha256": "0c68d70dcd52f896c29c66910a57abb533e587ec85d4273373e718e478398172",
+      "extracted_sha256": "56d7648135561d81b63b15063796f9d960b438f480f36b2f1751238bd901c8a6",
+      "unchanged": true,
+      "source_lf_sha256": "56d7648135561d81b63b15063796f9d960b438f480f36b2f1751238bd901c8a6",
+      "byte_identical": false
+    },
+    "frontend/src/CommercialInsurancePage.tsx": {
+      "source": "integrations/harness-ocr/frontend/src/CommercialInsurancePage.tsx",
+      "source_sha256": "517cdc1c6d566097ae36fdc87bbf5c032da2577f41cf2f11d7fe69f6c6d480c3",
+      "extracted_sha256": "7cab0d57c27417e486454e4e6f3ee941a4739084c0ca0bc529ccaf25d3c7cd1a",
+      "unchanged": true,
+      "source_lf_sha256": "7cab0d57c27417e486454e4e6f3ee941a4739084c0ca0bc529ccaf25d3c7cd1a",
+      "byte_identical": false
+    },
+    "frontend/src/commercialPageScope.ts": {
+      "source": "integrations/harness-ocr/frontend/src/commercialPageScope.ts",
+      "source_sha256": "0af81ea8d43efc33a19b7b6b2b948b4fba28af0e534c035d97101ae7ae7b4ed7",
+      "extracted_sha256": "0af81ea8d43efc33a19b7b6b2b948b4fba28af0e534c035d97101ae7ae7b4ed7",
+      "unchanged": true,
+      "source_lf_sha256": "0af81ea8d43efc33a19b7b6b2b948b4fba28af0e534c035d97101ae7ae7b4ed7",
+      "byte_identical": true
+    },
+    "frontend/src/commercialResult.ts": {
+      "source": "integrations/harness-ocr/frontend/src/commercialResult.ts",
+      "source_sha256": "9e927bed48d5c2531b12af189de812de52ab2fc0f1dd59249524130ce7fe95fa",
+      "extracted_sha256": "9e927bed48d5c2531b12af189de812de52ab2fc0f1dd59249524130ce7fe95fa",
+      "unchanged": true,
+      "source_lf_sha256": "9e927bed48d5c2531b12af189de812de52ab2fc0f1dd59249524130ce7fe95fa",
+      "byte_identical": true
+    },
+    "frontend/src/global.css": {
+      "source": "integrations/harness-ocr/frontend/src/global.css",
+      "source_sha256": "f6da26a04c0a43872a499cc8318f44fe36cfadfb35ec8196246919dca46ff0b6",
+      "extracted_sha256": "f6da26a04c0a43872a499cc8318f44fe36cfadfb35ec8196246919dca46ff0b6",
+      "unchanged": true,
+      "source_lf_sha256": "f6da26a04c0a43872a499cc8318f44fe36cfadfb35ec8196246919dca46ff0b6",
+      "byte_identical": true
+    },
+    "frontend/src/harness.module.css": {
+      "source": "integrations/harness-ocr/frontend/src/harness.module.css",
+      "source_sha256": "2224e54c9bd2e1cdeee6f7a4b81533f6fd4e27881264ca34d3220b8487581187",
+      "extracted_sha256": "f3876f6b93bc4cf715ce2d4d628a4a748cacf77b21458820811bb63036a45f30",
+      "unchanged": true,
+      "source_lf_sha256": "f3876f6b93bc4cf715ce2d4d628a4a748cacf77b21458820811bb63036a45f30",
+      "byte_identical": false
+    },
+    "frontend/src/main.tsx": {
+      "source": "integrations/harness-ocr/frontend/src/main.tsx",
+      "source_sha256": "d8f6108154152d9ae77bda2f115ca1e4c15a031ab25f16f27cf0d9719ab43261",
+      "extracted_sha256": "b9b341643493675d6ad6e1c5a125ce3d2b7231bd9d10d369a2e41fa99375127c",
+      "unchanged": false,
+      "source_lf_sha256": "d8f6108154152d9ae77bda2f115ca1e4c15a031ab25f16f27cf0d9719ab43261",
+      "byte_identical": false
+    },
+    "frontend/src/resultAdapter.ts": {
+      "source": "integrations/harness-ocr/frontend/src/resultAdapter.ts",
+      "source_sha256": "a954e25a2e5f93586a933882235a82102134c7920981991b6c89c124885086fc",
+      "extracted_sha256": "a954e25a2e5f93586a933882235a82102134c7920981991b6c89c124885086fc",
+      "unchanged": true,
+      "source_lf_sha256": "a954e25a2e5f93586a933882235a82102134c7920981991b6c89c124885086fc",
+      "byte_identical": true
+    },
+    "frontend/src/VerificationOverview.tsx": {
+      "source": "integrations/harness-ocr/frontend/src/VerificationOverview.tsx",
+      "source_sha256": "0c7290f009eb374bd2f0c050acad9b8e7c86331422be196ed8171b48a83d5c04",
+      "extracted_sha256": "0c7290f009eb374bd2f0c050acad9b8e7c86331422be196ed8171b48a83d5c04",
+      "unchanged": true,
+      "source_lf_sha256": "0c7290f009eb374bd2f0c050acad9b8e7c86331422be196ed8171b48a83d5c04",
+      "byte_identical": true
+    },
+    "frontend/package.json": {
+      "source": "integrations/harness-ocr/frontend/package.json",
+      "source_sha256": "4b70b68e6b07b26ca3ee2ce7b61cf401214c160a33ef91ad8e1835b78ef02601",
+      "extracted_sha256": "a77648e46f235c783cbb7bcd6ca4c5368b0d61db617cb49c8759e32e5b14863d",
+      "unchanged": false,
+      "source_lf_sha256": "4b70b68e6b07b26ca3ee2ce7b61cf401214c160a33ef91ad8e1835b78ef02601",
+      "byte_identical": false
+    },
+    "frontend/package-lock.json": {
+      "source": "integrations/harness-ocr/frontend/package-lock.json",
+      "source_sha256": "3415a83fe335205c89a8a5bfe29fb04e291107daf7e0d15ca442f80b789cde8a",
+      "extracted_sha256": "8f9a7b7ada6b413717f739d75504c5d04cf72e09289b48610c79ef9706c36135",
+      "unchanged": false,
+      "source_lf_sha256": "3415a83fe335205c89a8a5bfe29fb04e291107daf7e0d15ca442f80b789cde8a",
+      "byte_identical": false
+    },
+    "frontend/tsconfig.json": {
+      "source": "integrations/harness-ocr/frontend/tsconfig.json",
+      "source_sha256": "826886b3a92a5c02830f01ef4296f29daebe8ce560cee97d11cd7828d19b4761",
+      "extracted_sha256": "826886b3a92a5c02830f01ef4296f29daebe8ce560cee97d11cd7828d19b4761",
+      "unchanged": true,
+      "source_lf_sha256": "826886b3a92a5c02830f01ef4296f29daebe8ce560cee97d11cd7828d19b4761",
+      "byte_identical": true
+    },
+    "frontend/index.html": {
+      "source": "integrations/harness-ocr/frontend/index.html",
+      "source_sha256": "cdff33c9c0be30ea69628f8df7c76cc628dbce3b063222ab0f3ee8f1773963cc",
+      "extracted_sha256": "6e7eb0c5337a0406093a71d68aaa70dfa6974c023f7e8db355176bc6806a9adc",
+      "unchanged": false,
+      "source_lf_sha256": "cdff33c9c0be30ea69628f8df7c76cc628dbce3b063222ab0f3ee8f1773963cc",
+      "byte_identical": false
+    },
+    "frontend/tests/result-adapter.test.mjs": {
+      "source": "integrations/harness-ocr/frontend/tests/result-adapter.test.mjs",
+      "source_sha256": "7179e974d4028e8e03e1fc2152e44ca9aa61770742ca004a128d730d34b1fdbf",
+      "extracted_sha256": "7179e974d4028e8e03e1fc2152e44ca9aa61770742ca004a128d730d34b1fdbf",
+      "unchanged": true,
+      "source_lf_sha256": "7179e974d4028e8e03e1fc2152e44ca9aa61770742ca004a128d730d34b1fdbf",
+      "byte_identical": true
+    },
+    "frontend/tests/result-rendering.test.mjs": {
+      "source": "integrations/harness-ocr/frontend/tests/result-rendering.test.mjs",
+      "source_sha256": "150bd2268867050f31661ed08222aae48ddabfb7e54718b1a5b2e1efae835460",
+      "extracted_sha256": "150bd2268867050f31661ed08222aae48ddabfb7e54718b1a5b2e1efae835460",
+      "unchanged": true,
+      "source_lf_sha256": "150bd2268867050f31661ed08222aae48ddabfb7e54718b1a5b2e1efae835460",
+      "byte_identical": true
+    },
+    "backend/tests/test_commercial_primary.py": {
+      "source": "integrations/harness-ocr/backend/tests/test_commercial_primary.py",
+      "source_sha256": "5e6fd050a8b93ba6c96e6cf319465cd5c6cbb0d9c4e0eb70f7557031b94c248f",
+      "extracted_sha256": "6c08803bd5d2ba42588477e65f31c9ec34afd5b1cb6905544c05ef7f413b1146",
+      "unchanged": false,
+      "source_lf_sha256": "5e6fd050a8b93ba6c96e6cf319465cd5c6cbb0d9c4e0eb70f7557031b94c248f",
+      "byte_identical": false
+    },
+    "backend/tests/test_commercial_deployment.py": {
+      "source": "integrations/harness-ocr/backend/tests/test_commercial_deployment.py",
+      "source_sha256": "da7531dacfd5a4d79ce14318e22fc533c26c87db90e21adee37855c1132ad475",
+      "extracted_sha256": "04c0e74ea8567f73df484f8aeb2fafaf95712e31a4a0ee1e067b4411e52c1d4b",
+      "unchanged": false,
+      "source_lf_sha256": "f418327162c983e79705144d3c500863fc3e62406b2ce96b7d574ef2e435e0e6",
+      "byte_identical": false
+    },
+    "backend/tests/test_commercial_seal_decisions.py": {
+      "source": "integrations/harness-ocr/backend/tests/test_commercial_seal_decisions.py",
+      "source_sha256": "4f125ed3ae8ef06eb6bfbcf05fb5cca5610f840604eed10183123f4a6719ba49",
+      "extracted_sha256": "4f125ed3ae8ef06eb6bfbcf05fb5cca5610f840604eed10183123f4a6719ba49",
+      "unchanged": true,
+      "source_lf_sha256": "4f125ed3ae8ef06eb6bfbcf05fb5cca5610f840604eed10183123f4a6719ba49",
+      "byte_identical": true
+    },
+    "backend/tests/test_three_model_pipeline.py": {
+      "source": "integrations/harness-ocr/backend/tests/test_three_model_pipeline.py",
+      "source_sha256": "9ad251b3baf459e86ef687a87caa0c25e522c041eadc6319f4228d9769e3f950",
+      "extracted_sha256": "096061f6dd593c956fb58ad8b56718cb3e1e663ef9a1594888c3d9163f5b6fb7",
+      "unchanged": false,
+      "source_lf_sha256": "9ad251b3baf459e86ef687a87caa0c25e522c041eadc6319f4228d9769e3f950",
+      "byte_identical": false
+    },
+    "backend/tests/test_verification_core.py": {
+      "source": "integrations/harness-ocr/backend/tests/test_verification_core.py",
+      "source_sha256": "f8d65a71db7dfbc39bcb2159f128b6a085b2cd3e2d88d48ca418ba455ab876a0",
+      "extracted_sha256": "f8d65a71db7dfbc39bcb2159f128b6a085b2cd3e2d88d48ca418ba455ab876a0",
+      "unchanged": true,
+      "source_lf_sha256": "f8d65a71db7dfbc39bcb2159f128b6a085b2cd3e2d88d48ca418ba455ab876a0",
+      "byte_identical": true
+    },
+    "backend/tests/test_verification_evidence.py": {
+      "source": "integrations/harness-ocr/backend/tests/test_verification_evidence.py",
+      "source_sha256": "32e9adcfc1c9259d9b67974f4234f191dda2e9599ac49b40f1ecc3bb36652bac",
+      "extracted_sha256": "32e9adcfc1c9259d9b67974f4234f191dda2e9599ac49b40f1ecc3bb36652bac",
+      "unchanged": true,
+      "source_lf_sha256": "32e9adcfc1c9259d9b67974f4234f191dda2e9599ac49b40f1ecc3bb36652bac",
+      "byte_identical": true
+    },
+    "backend/tests/test_verification_orchestration.py": {
+      "source": "integrations/harness-ocr/backend/tests/test_verification_orchestration.py",
+      "source_sha256": "b31f4727810ad749845b1f1f0d67343c9e1a9f6801ff851eca1cd42c115e19ac",
+      "extracted_sha256": "912b34520137c402085b4d64b03d9d6380e1b66cfe974cf67d088875ea4bea82",
+      "unchanged": false,
+      "source_lf_sha256": "b31f4727810ad749845b1f1f0d67343c9e1a9f6801ff851eca1cd42c115e19ac",
+      "byte_identical": false
+    },
+    "backend/tests/test_verification_quick.py": {
+      "source": "integrations/harness-ocr/backend/tests/test_verification_quick.py",
+      "source_sha256": "6d28a4ca201164b60caffb42a8cfb2502ce4587e74320fb3c3d60d1197b30c8a",
+      "extracted_sha256": "0745f2157a56653dd6ae78487c9c0f88eec0f61ee64850770432b697bca5eb1e",
+      "unchanged": false,
+      "source_lf_sha256": "6d28a4ca201164b60caffb42a8cfb2502ce4587e74320fb3c3d60d1197b30c8a",
+      "byte_identical": false
+    },
+    "backend/tests/test_verification_regions.py": {
+      "source": "integrations/harness-ocr/backend/tests/test_verification_regions.py",
+      "source_sha256": "7fea595fa95f909995ad59763410cebe57a9e4fcbdfc56e44e1821ff55d6dcc3",
+      "extracted_sha256": "7fea595fa95f909995ad59763410cebe57a9e4fcbdfc56e44e1821ff55d6dcc3",
+      "unchanged": true,
+      "source_lf_sha256": "7fea595fa95f909995ad59763410cebe57a9e4fcbdfc56e44e1821ff55d6dcc3",
+      "byte_identical": true
+    },
+    "backend/tests/test_verification_constraints.py": {
+      "source": "integrations/harness-ocr/backend/tests/test_verification_constraints.py",
+      "source_sha256": "d1156a5b24e6471b52ad0f909297f1ca5a6417e1c1efd528e5141807aec3dc04",
+      "extracted_sha256": "d1156a5b24e6471b52ad0f909297f1ca5a6417e1c1efd528e5141807aec3dc04",
+      "unchanged": true,
+      "source_lf_sha256": "d1156a5b24e6471b52ad0f909297f1ca5a6417e1c1efd528e5141807aec3dc04",
+      "byte_identical": true
+    },
+    "backend/tests/test_hunyuan_fallback.py": {
+      "source": "integrations/harness-ocr/backend/tests/test_hunyuan_fallback.py",
+      "source_sha256": "3f57d24dc7d634cdbf7635ac62eda74091a28c46f09e61d3bfd54009a2bb54c9",
+      "extracted_sha256": "3f57d24dc7d634cdbf7635ac62eda74091a28c46f09e61d3bfd54009a2bb54c9",
+      "unchanged": true,
+      "source_lf_sha256": "3f57d24dc7d634cdbf7635ac62eda74091a28c46f09e61d3bfd54009a2bb54c9",
+      "byte_identical": true
+    },
+    "backend/tests/test_reader_repetition.py": {
+      "source": "integrations/harness-ocr/backend/tests/test_reader_repetition.py",
+      "source_sha256": "1f44d46bf5ba1abb84e0d970377cab2d187d722a6574d77156cd8ff1abb199ce",
+      "extracted_sha256": "1f44d46bf5ba1abb84e0d970377cab2d187d722a6574d77156cd8ff1abb199ce",
+      "unchanged": true,
+      "source_lf_sha256": "1f44d46bf5ba1abb84e0d970377cab2d187d722a6574d77156cd8ff1abb199ce",
+      "byte_identical": true
+    },
+    "backend/tests/test_reader_recovery.py": {
+      "source": "integrations/harness-ocr/backend/tests/test_reader_recovery.py",
+      "source_sha256": "251259c3ba1a6572e68360eccbda8130c836be73182376634b47d7a01fb82fd1",
+      "extracted_sha256": "90aee1a37191d8e280b0e1c33969a6abe3fd87e53eb5fa4ff84c81399b96b430",
+      "unchanged": false,
+      "source_lf_sha256": "251259c3ba1a6572e68360eccbda8130c836be73182376634b47d7a01fb82fd1",
+      "byte_identical": false
+    },
+    "backend/tests/test_local_capacity.py": {
+      "source": "integrations/harness-ocr/backend/tests/test_local_capacity.py",
+      "source_sha256": "6fb59c968902f4f1cb00e8ad21962250c08ada7d17f21020ebace53083e66fef",
+      "extracted_sha256": "6fb59c968902f4f1cb00e8ad21962250c08ada7d17f21020ebace53083e66fef",
+      "unchanged": true,
+      "source_lf_sha256": "6fb59c968902f4f1cb00e8ad21962250c08ada7d17f21020ebace53083e66fef",
+      "byte_identical": true
+    },
+    "backend/tests/test_literal_profiles.py": {
+      "source": "integrations/harness-ocr/backend/tests/test_literal_profiles.py",
+      "source_sha256": "21d38c515d0ae0254b7f5c87e449b1bae9b0d0a3615f4dc943953e895baddc95",
+      "extracted_sha256": "21d38c515d0ae0254b7f5c87e449b1bae9b0d0a3615f4dc943953e895baddc95",
+      "unchanged": true,
+      "source_lf_sha256": "21d38c515d0ae0254b7f5c87e449b1bae9b0d0a3615f4dc943953e895baddc95",
+      "byte_identical": true
+    },
+    "backend/tests/test_semantic_guard.py": {
+      "source": "integrations/harness-ocr/backend/tests/test_semantic_guard.py",
+      "source_sha256": "6daf5d00ed6e36c2221061292e1b72964a04a223907346ffb04ad74635a20795",
+      "extracted_sha256": "6daf5d00ed6e36c2221061292e1b72964a04a223907346ffb04ad74635a20795",
+      "unchanged": true,
+      "source_lf_sha256": "6daf5d00ed6e36c2221061292e1b72964a04a223907346ffb04ad74635a20795",
+      "byte_identical": true
+    },
+    "backend/tests/test_structured_primary_review.py": {
+      "source": "integrations/harness-ocr/backend/tests/test_structured_primary_review.py",
+      "source_sha256": "84c9cde5e4543765fed9ce42cbf48acce2e7697ddd51c8d4cba05ea3bce56307",
+      "extracted_sha256": "40e73ebd3db2303b990fe0024593902bb44c9de71edfd97550b865c60ff3f4c9",
+      "unchanged": false,
+      "source_lf_sha256": "84c9cde5e4543765fed9ce42cbf48acce2e7697ddd51c8d4cba05ea3bce56307",
+      "byte_identical": false
+    },
+    "backend/tests/test_structured_projection.py": {
+      "source": "integrations/harness-ocr/backend/tests/test_structured_projection.py",
+      "source_sha256": "14b348ae2d3f080b0e2699b4aaad94018234847a23c1fc78cfc4617e2964af17",
+      "extracted_sha256": "14b348ae2d3f080b0e2699b4aaad94018234847a23c1fc78cfc4617e2964af17",
+      "unchanged": true,
+      "source_lf_sha256": "14b348ae2d3f080b0e2699b4aaad94018234847a23c1fc78cfc4617e2964af17",
+      "byte_identical": true
+    },
+    "backend/tests/test_organization_components.py": {
+      "source": "integrations/harness-ocr/backend/tests/test_organization_components.py",
+      "source_sha256": "277356bc38f426c56d924ce60af4cbd859fcc6deae2c7810221ac2d22509c978",
+      "extracted_sha256": "0f67f4c97c39b4c7cabe288e8105855a615a721f2e999ec2ca0f2ddab89d7422",
+      "unchanged": false,
+      "source_lf_sha256": "277356bc38f426c56d924ce60af4cbd859fcc6deae2c7810221ac2d22509c978",
+      "byte_identical": false
+    },
+    "backend/tests/test_value_structure.py": {
+      "source": "integrations/harness-ocr/backend/tests/test_value_structure.py",
+      "source_sha256": "cd2db33f92b1866750aa9888515fff31fe6d672c5aa994a7574c719ef22690d8",
+      "extracted_sha256": "cd2db33f92b1866750aa9888515fff31fe6d672c5aa994a7574c719ef22690d8",
+      "unchanged": true,
+      "source_lf_sha256": "cd2db33f92b1866750aa9888515fff31fe6d672c5aa994a7574c719ef22690d8",
+      "byte_identical": true
+    },
+    "backend/tests/test_reading_bindings.py": {
+      "source": "integrations/harness-ocr/backend/tests/test_reading_bindings.py",
+      "source_sha256": "76f29be2cd187a1af962f8048b51de5a5c72e843b2ef26bb0fe7aa0d5b6b3324",
+      "extracted_sha256": "6469267b8331eec0b3e3f0ef0859d05968435f399ecfa8a26382825e9826e99d",
+      "unchanged": false,
+      "source_lf_sha256": "76f29be2cd187a1af962f8048b51de5a5c72e843b2ef26bb0fe7aa0d5b6b3324",
+      "byte_identical": false
+    },
+    "backend/tests/test_visual_regions.py": {
+      "source": "integrations/harness-ocr/backend/tests/test_visual_regions.py",
+      "source_sha256": "d79ccd11ae90a59694af28adaa398d8f70b06fba657a7261aebf450cebfc68f6",
+      "extracted_sha256": "58ca39dde8af17eecb2f71100f6a441c02d6a2115d094a4b11a81d09d5ad2c1a",
+      "unchanged": false,
+      "source_lf_sha256": "d79ccd11ae90a59694af28adaa398d8f70b06fba657a7261aebf450cebfc68f6",
+      "byte_identical": false
+    },
+    "backend/tests/test_case_sensitive_codes.py": {
+      "source": "integrations/harness-ocr/backend/tests/test_case_sensitive_codes.py",
+      "source_sha256": "0340526ce15560fc8c8aa540f88004b5677ff94474b9896c1ba830da17eff0f6",
+      "extracted_sha256": "0340526ce15560fc8c8aa540f88004b5677ff94474b9896c1ba830da17eff0f6",
+      "unchanged": true,
+      "source_lf_sha256": "0340526ce15560fc8c8aa540f88004b5677ff94474b9896c1ba830da17eff0f6",
+      "byte_identical": true
+    },
+    "backend/tests/test_role_context_groups.py": {
+      "source": "integrations/harness-ocr/backend/tests/test_role_context_groups.py",
+      "source_sha256": "01f509f102d323b2e84939f80f11450975f9218adad4c3fbe35688a4959162fb",
+      "extracted_sha256": "b9f7564a3e2353eda56bcc9bc133219771e99c3edc66e35b381cca4f7addf98c",
+      "unchanged": false,
+      "source_lf_sha256": "01f509f102d323b2e84939f80f11450975f9218adad4c3fbe35688a4959162fb",
+      "byte_identical": false
+    },
+    "backend/tests/test_saved_verification.py": {
+      "source": "integrations/harness-ocr/backend/tests/test_saved_verification.py",
+      "source_sha256": "31df233f9ae6541e9ea77fdde4d88feab41687f88774ef3a27c17fc5b92c1896",
+      "extracted_sha256": "31df233f9ae6541e9ea77fdde4d88feab41687f88774ef3a27c17fc5b92c1896",
+      "unchanged": true,
+      "source_lf_sha256": "31df233f9ae6541e9ea77fdde4d88feab41687f88774ef3a27c17fc5b92c1896",
+      "byte_identical": true
+    },
+    "backend/tests/test_unified_labels.py": {
+      "source": "integrations/harness-ocr/backend/tests/test_unified_labels.py",
+      "source_sha256": "8b4d3a7acf0d71285f5ad3f7cf049c684c632c6750b0d4a8cd0e242205e24b10",
+      "extracted_sha256": "8b4d3a7acf0d71285f5ad3f7cf049c684c632c6750b0d4a8cd0e242205e24b10",
+      "unchanged": true,
+      "source_lf_sha256": "8b4d3a7acf0d71285f5ad3f7cf049c684c632c6750b0d4a8cd0e242205e24b10",
+      "byte_identical": true
+    },
+    "backend/tests/test_compact_reading.py": {
+      "source": "integrations/harness-ocr/backend/tests/test_compact_reading.py",
+      "source_sha256": "3597442f2a22ad779b7496ffa59afc8ed575abbddc5014fdd6d996c3caa524f0",
+      "extracted_sha256": "3597442f2a22ad779b7496ffa59afc8ed575abbddc5014fdd6d996c3caa524f0",
+      "unchanged": true,
+      "source_lf_sha256": "3597442f2a22ad779b7496ffa59afc8ed575abbddc5014fdd6d996c3caa524f0",
+      "byte_identical": true
+    },
+    "backend/tests/test_contract_checks.py": {
+      "source": "integrations/harness-ocr/backend/tests/test_contract_checks.py",
+      "source_sha256": "8632207342c0e7fc5c61de917d6450b61fd19efb7b80f580b3e8ffcf8f73e6fa",
+      "extracted_sha256": "8632207342c0e7fc5c61de917d6450b61fd19efb7b80f580b3e8ffcf8f73e6fa",
+      "unchanged": true,
+      "source_lf_sha256": "8632207342c0e7fc5c61de917d6450b61fd19efb7b80f580b3e8ffcf8f73e6fa",
+      "byte_identical": true
+    },
+    "backend/tests/test_tool_reliability.py": {
+      "source": "integrations/harness-ocr/backend/tests/test_tool_reliability.py",
+      "source_sha256": "d5edc4e93e7f2aefd125eecfe7558eaaaa3eee436dfa6157f880f1cd721ac629",
+      "extracted_sha256": "d5edc4e93e7f2aefd125eecfe7558eaaaa3eee436dfa6157f880f1cd721ac629",
+      "unchanged": true,
+      "source_lf_sha256": "d5edc4e93e7f2aefd125eecfe7558eaaaa3eee436dfa6157f880f1cd721ac629",
+      "byte_identical": true
+    },
+    "docs/workflow.png": {
+      "source": "output/commercial_workflow_20261207/新版商业险识别全流程.png",
+      "source_sha256": "a2d4cabc178bd090fa65d7943a26ef4edf39b13c11c61355c878c3ec7c6945b6",
+      "extracted_sha256": "a2d4cabc178bd090fa65d7943a26ef4edf39b13c11c61355c878c3ec7c6945b6",
+      "unchanged": true,
+      "source_lf_sha256": "a2d4cabc178bd090fa65d7943a26ef4edf39b13c11c61355c878c3ec7c6945b6",
+      "byte_identical": true
+    }
+  },
+  "comparison": "UTF-8 text compared after CRLF-to-LF normalization; binary files compared byte-for-byte"
+}

@@ -1,0 +1,56 @@
+{
+  "schema_id": "business_license.2.2.1",
+  "document_type": "business_license",
+  "groups": [],
+  "fields": [
+    {
+      "key": "credit_code",
+      "label": "统一社会信用代码",
+      "ordinal": 1,
+      "aliases": []
+    },
+    {
+      "key": "company_name",
+      "label": "名称",
+      "ordinal": 2,
+      "aliases": [
+        "企业名称"
+      ]
+    },
+    {
+      "key": "registered_capital",
+      "label": "注册资本",
+      "ordinal": 3
+    },
+    {
+      "key": "company_type",
+      "label": "类型",
+      "ordinal": 4
+    },
+    {
+      "key": "establishment_date",
+      "label": "成立日期",
+      "ordinal": 5
+    },
+    {
+      "key": "legal_representative",
+      "label": "法定代表人",
+      "ordinal": 6
+    },
+    {
+      "key": "registered_address",
+      "label": "住所",
+      "ordinal": 7
+    },
+    {
+      "key": "business_term",
+      "label": "营业期限",
+      "ordinal": 8
+    },
+    {
+      "key": "business_scope",
+      "label": "经营范围",
+      "ordinal": 9
+    }
+  ]
+}

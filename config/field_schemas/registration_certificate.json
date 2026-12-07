@@ -1,0 +1,16 @@
+{
+  "schema_id": "registration_certificate.2.2.1",
+  "document_type": "registration_certificate",
+  "fields": [
+    {"key":"certificate_number","label":"机动车登记证书编号","ordinal":1,"aliases":["编号","证书编号"]},
+    {"key":"vin","label":"车辆识别代号/车架号","ordinal":2,"aliases":["车辆识别代号","车架号"]},
+    {"key":"engine_number","label":"发动机号","ordinal":3,"aliases":["发动机号码"]},
+    {"key":"displacement","label":"排量","ordinal":4,"aliases":["排量/功率","排量和功率"]},
+    {"key":"license_plate","label":"机动车登记编号","ordinal":5,"aliases":["号牌号码","车牌号"]},
+    {"key":"manufacturing_date","label":"车辆出厂日期","ordinal":6,"aliases":["出厂日期","车辆制造日期"]},
+    {"key":"initial_registration_date","label":"初次登记日期","ordinal":7,"aliases":["注册登记日期"]},
+    {"key":"vehicle_color","label":"车身颜色","ordinal":8,"aliases":["颜色"]},
+    {"key":"transfer_dates","label":"过户日期","ordinal":9,"aliases":["转让登记日期","转移登记日期"]},
+    {"key":"security_print_code","label":"防伪印刷码","ordinal":10}
+  ]
+}
