@@ -10,7 +10,7 @@ import pytest
 
 from harness_ocr.app import create_app
 from harness_ocr.config import load_multimodal_config
-from harness_ocr.runtime import ROOT, load_harness_settings
+from harness_ocr.runtime import ROOT, check_ocr_ready, load_harness_settings
 
 
 def test_default_settings_are_deployed_local_hybrid():
@@ -22,6 +22,18 @@ def test_default_settings_are_deployed_local_hybrid():
     provider = load_multimodal_config().get_provider(settings['models']['qwen'])
     assert (provider.model, provider.context_window, provider.max_concurrency) == ('Qwen4-35B-A3B', 8192, 1)
     assert not provider.requires_api_key
+
+
+def test_current_internal_services_do_not_require_keys(monkeypatch):
+    for name in ('HUNYUAN_OCR_API_KEY', 'HUNYUAN_API_KEY', 'QWEN_API_KEY'):
+        monkeypatch.delenv(name, raising=False)
+    providers = load_multimodal_config()
+    settings = load_harness_settings()
+    for role in ('qwen', 'hunyuan_ocr'):
+        provider = providers.get_provider(settings['models'][role])
+        assert not provider.requires_api_key
+        assert not provider.resolve_api_key()
+    check_ocr_ready()
 
 
 def test_all_application_entries_are_commercial_only():

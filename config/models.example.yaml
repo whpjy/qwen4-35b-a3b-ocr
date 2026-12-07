@@ -23,8 +23,7 @@ providers:
     base_url: http://192.168.110.160:4406/v1
     endpoint: /chat/completions
     model: HunyuanOCR
-    requires_api_key: true
-    api_key_env: HUNYUAN_OCR_API_KEY
+    requires_api_key: false
     timeout: 180
     vision_content_order: images_first
     vision_max_image_side: 1920

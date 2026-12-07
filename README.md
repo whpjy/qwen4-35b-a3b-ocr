@@ -14,8 +14,7 @@
 
 `config/models.example.yaml` 提供现有内网地址：35B在170服务器的4407端口，
 PP-OCR在160服务器的8280端口，混元在160服务器的4406端口。
-地址可按实际部署修改。现有混元服务通过 `HUNYUAN_OCR_API_KEY` 环境变量读取密钥，
-请在运行前配置，或在已忽略的 `config/models.local.yaml` 中设置 `api_key`。
+地址可按实际部署修改。当前三个内网模型服务均不要求API密钥，默认配置可直接用于调用。
 
 ## 启动
 
@@ -25,7 +24,6 @@ PP-OCR在160服务器的8280端口，混元在160服务器的4406端口。
 python -m venv .venv
 .venv/Scripts/python.exe -m pip install -r requirements.txt
 Copy-Item config/models.example.yaml config/models.local.yaml
-$env:HUNYUAN_OCR_API_KEY='填写混元服务密钥'
 npm --prefix frontend ci
 npm --prefix frontend run build
 .venv/Scripts/python.exe scripts/serve.py --port 8101
